@@ -1,0 +1,242 @@
+# ==========================================
+# STOIC PHILOSOPHY - Marcus Aurelius
+# ==========================================
+"You have power over your mind, not outside events. Realize this, and you will find strength." - Marcus Aurelius
+"The happiness of your life depends upon the quality of your thoughts." - Marcus Aurelius
+"Waste no more time arguing about what a good man should be. Be one." - Marcus Aurelius
+"Very little is needed to make a happy life; it is all within yourself, in your way of thinking." - Marcus Aurelius
+"The soul becomes dyed with the color of its thoughts." - Marcus Aurelius
+"If it is not right, do not do it. If it is not true, do not say it." - Marcus Aurelius
+"Never let the future disturb you. You will meet it with the same weapons of reason." - Marcus Aurelius
+"The object of life is not to be on the side of the majority, but to escape finding oneself in the ranks of the insane." - Marcus Aurelius
+"Accept the things to which fate binds you, and love the people with whom fate brings you together." - Marcus Aurelius
+"When you arise in the morning, think of what a precious privilege it is to be alive." - Marcus Aurelius
+"The best revenge is not to be like your enemy." - Marcus Aurelius
+"It is not death that a man should fear, but he should fear never beginning to live." - Marcus Aurelius
+"How much time he gains who does not look to see what his neighbor says or does." - Marcus Aurelius
+"Confine yourself to the present." - Marcus Aurelius
+"Everything we hear is an opinion, not a fact. Everything we see is a perspective, not the truth." - Marcus Aurelius
+"Look back over the past, with its changing empires that rose and fell, and you can foresee the future too." - Marcus Aurelius
+"Begin each day by telling yourself: Today I shall meet with interference, ingratitude, insolence, disloyalty, ill-will, and selfishness." - Marcus Aurelius
+"Our life is what our thoughts make it." - Marcus Aurelius
+"Receive without conceit, release without struggle." - Marcus Aurelius
+"The impediment to action advances action. What stands in the way becomes the way." - Marcus Aurelius
+"Loss is nothing else but change, and change is Nature's delight." - Marcus Aurelius
+"Do not act as if you had ten thousand years to live." - Marcus Aurelius
+"Dwell on the beauty of life. Watch the stars, and see yourself running with them." - Marcus Aurelius
+"Think of yourself as dead. You have lived your life. Now take what's left and live it properly." - Marcus Aurelius
+"No man is free who is not master of himself." - Marcus Aurelius
+
+# ==========================================
+# STOIC PHILOSOPHY - Seneca
+# ==========================================
+"We suffer more often in imagination than in reality." - Seneca
+"Luck is what happens when preparation meets opportunity." - Seneca
+"It is not that we have a short time to live, but that we waste a lot of it." - Seneca
+"Difficulties strengthen the mind, as labor does the body." - Seneca
+"While we wait for life, life passes." - Seneca
+"True happiness is to enjoy the present, without anxious dependence upon the future." - Seneca
+"He who is brave is free." - Seneca
+"We are more often frightened than hurt; and we suffer more from imagination than from reality." - Seneca
+"Begin at once to live, and count each separate day as a separate life." - Seneca
+"As is a tale, so is life: not how long it is, but how good it is, is what matters." - Seneca
+"If a man knows not to which port he sails, no wind is favorable." - Seneca
+"It is not the man who has too little that is poor, but the one who hankers after more." - Seneca
+"Sometimes even to live is an act of courage." - Seneca
+"Hang on to your youthful enthusiasms – you'll be able to use them better when you're older." - Seneca
+"The whole future lies in uncertainty: live immediately." - Seneca
+"Wealth is the slave of a wise man and the master of a fool." - Seneca
+"Religion is regarded by the common people as true, by the wise as false, and by rulers as useful." - Seneca
+"Associate with people who are likely to improve you." - Seneca
+"No man was ever wise by chance." - Seneca
+"Life is long if you know how to use it." - Seneca
+"Every new beginning comes from some other beginning's end." - Seneca
+"Throw me to the wolves and I will return leading the pack." - Seneca
+"A gem cannot be polished without friction, nor a man perfected without trials." - Seneca
+"Ignorance is the cause of fear." - Seneca
+"The greatest blessings of mankind are within us and within our reach." - Seneca
+
+# ==========================================
+# STOIC PHILOSOPHY - Epictetus
+# ==========================================
+"It's not what happens to you, but how you react to it that matters." - Epictetus
+"First say to yourself what you would be; and then do what you have to do." - Epictetus
+"Man is not worried by real problems so much as by his imagined anxieties about real problems." - Epictetus
+"Wealth consists not in having great possessions, but in having few wants." - Epictetus
+"No man is free who is not master of himself." - Epictetus
+"Make the best use of what is in your power, and take the rest as it happens." - Epictetus
+"Don't explain your philosophy. Embody it." - Epictetus
+"He is a wise man who does not grieve for the things which he has not, but rejoices for those which he has." - Epictetus
+"Circumstances don't make the man, they only reveal him to himself." - Epictetus
+"Freedom is the only worthy goal in life. It is won by disregarding things that lie beyond our control." - Epictetus
+"Only the educated are free." - Epictetus
+"Caretake this moment. Immerse yourself in its particulars." - Epictetus
+"Any person capable of angering you becomes your master." - Epictetus
+"If you want to improve, be content to be thought foolish and stupid." - Epictetus
+"People are not disturbed by things, but by the views they take of them." - Epictetus
+"You are a little soul carrying around a corpse." - Epictetus
+"The key is to keep company only with people who uplift you." - Epictetus
+"Seek not the good in external things; seek it in yourselves." - Epictetus
+"Know, first, who you are, and then adorn yourself accordingly." - Epictetus
+"Other people's views and troubles can be contagious. Don't sabotage yourself." - Epictetus
+
+# ==========================================
+# STOIC PHILOSOPHY - Other Stoics
+# ==========================================
+"We cannot choose our external circumstances, but we can always choose how we respond to them." - Epictetus
+"The mind that is anxious about future events is miserable." - Seneca
+"Fate leads the willing and drags along the reluctant." - Cleanthes
+"Live according to nature." - Zeno of Citium
+"Man conquers the world by conquering himself." - Zeno of Citium
+"Well-being is realized by small steps, but is truly no small thing." - Zeno of Citium
+"Steel your sensibilities, so that life shall hurt you as little as possible." - Zeno of Citium
+"The goal of life is living in agreement with Nature." - Zeno of Citium
+"No evil is honorable, but death is honorable; therefore death is not evil." - Zeno of Citium
+"Better to trip with the feet than with the tongue." - Zeno of Citium
+
+# ==========================================
+# TECH & ENTREPRENEURSHIP
+# ==========================================
+"The only way to do great work is to love what you do." - Steve Jobs
+"Stay hungry, stay foolish." - Steve Jobs
+"Innovation distinguishes between a leader and a follower." - Steve Jobs
+"Your time is limited, don't waste it living someone else's life." - Steve Jobs
+"Design is not just what it looks like and feels like. Design is how it works." - Steve Jobs
+"Move fast and break things. Unless you are breaking stuff, you are not moving fast enough." - Mark Zuckerberg
+"The biggest risk is not taking any risk." - Mark Zuckerberg
+"Done is better than perfect." - Sheryl Sandberg
+"If you're offered a seat on a rocket ship, don't ask what seat. Just get on." - Sheryl Sandberg
+"Chase the vision, not the money; the money will end up following you." - Tony Hsieh
+"Ideas are easy. Implementation is hard." - Guy Kawasaki
+"Your most unhappy customers are your greatest source of learning." - Bill Gates
+"It's fine to celebrate success but it is more important to heed the lessons of failure." - Bill Gates
+"Success is a lousy teacher. It seduces smart people into thinking they can't lose." - Bill Gates
+"The way to get started is to quit talking and begin doing." - Walt Disney
+"I have not failed. I've just found 10,000 ways that won't work." - Thomas Edison
+"Genius is one percent inspiration and ninety-nine percent perspiration." - Thomas Edison
+"The best way to predict the future is to invent it." - Alan Kay
+"Any sufficiently advanced technology is indistinguishable from magic." - Arthur C. Clarke
+"Simplicity is the ultimate sophistication." - Leonardo da Vinci
+"The only thing worse than starting something and failing is not starting something." - Seth Godin
+"Make something people want." - Paul Graham
+"If you're not embarrassed by the first version of your product, you've launched too late." - Reid Hoffman
+"The critical ingredient is getting off your butt and doing something." - Nolan Bushnell
+"There's no shortage of remarkable ideas, what's missing is the will to execute them." - Seth Godin
+"In the long run, the sharpest weapon of all is a kind and gentle spirit." - Anne Frank
+"The entrepreneur always searches for change, responds to it, and exploits it as an opportunity." - Peter Drucker
+"Risk more than others think is safe. Dream more than others think is practical." - Howard Schultz
+"Don't be afraid to give up the good to go for the great." - John D. Rockefeller
+"Work like there is someone working 24 hours a day to take it all away from you." - Mark Cuban
+
+# ==========================================
+# BUSINESS & SUCCESS
+# ==========================================
+"The secret of getting ahead is getting started." - Mark Twain
+"Success usually comes to those who are too busy to be looking for it." - Henry David Thoreau
+"Opportunities don't happen. You create them." - Chris Grosser
+"Don't be afraid to give up the good to go for the great." - John D. Rockefeller
+"I find that the harder I work, the more luck I seem to have." - Thomas Jefferson
+"Success is not final, failure is not fatal: it is the courage to continue that counts." - Winston Churchill
+"The way to get started is to quit talking and begin doing." - Walt Disney
+"Don't be distracted by criticism. Remember, the only taste of success some people get is to take a bite out of you." - Zig Ziglar
+"It is better to fail in originality than to succeed in imitation." - Herman Melville
+"The road to success and the road to failure are almost exactly the same." - Colin R. Davis
+"All progress takes place outside the comfort zone." - Michael John Bobak
+"What seems to us as bitter trials are often blessings in disguise." - Oscar Wilde
+"The distance between insanity and genius is measured only by success." - Bruce Feirstein
+"If you really look closely, most overnight successes took a long time." - Steve Jobs
+"A person who never made a mistake never tried anything new." - Albert Einstein
+"Price is what you pay. Value is what you get." - Warren Buffett
+"Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1." - Warren Buffett
+"Someone's sitting in the shade today because someone planted a tree a long time ago." - Warren Buffett
+"In the business world, the rearview mirror is always clearer than the windshield." - Warren Buffett
+"The best investment you can make is in yourself." - Warren Buffett
+
+# ==========================================
+# HEALTH & LIFESTYLE
+# ==========================================
+"Take care of your body. It's the only place you have to live." - Jim Rohn
+"The greatest wealth is health." - Virgil
+"A healthy outside starts from the inside." - Robert Urich
+"Health is not valued till sickness comes." - Thomas Fuller
+"To keep the body in good health is a duty, otherwise we shall not be able to keep our mind strong and clear." - Buddha
+"Let food be thy medicine and medicine be thy food." - Hippocrates
+"Walking is man's best medicine." - Hippocrates
+"Those who think they have no time for exercise will sooner or later have to find time for illness." - Edward Stanley
+"Physical fitness is the first requisite of happiness." - Joseph Pilates
+"Movement is a medicine for creating change in a person's physical, emotional, and mental states." - Carol Welch
+"Sleep is the best meditation." - Dalai Lama
+"A good laugh and a long sleep are the best cures in the doctor's book." - Irish Proverb
+"Early to bed and early to rise makes a man healthy, wealthy, and wise." - Benjamin Franklin
+"The mind and body are not separate. What affects one, affects the other." - Anonymous
+"He who has health has hope, and he who has hope has everything." - Arabian Proverb
+"Your body hears everything your mind says." - Naomi Judd
+"Rest when you're weary. Refresh and renew yourself, your body, your mind, your spirit." - Ralph Marston
+"The first wealth is health." - Ralph Waldo Emerson
+"Time and health are two precious assets that we don't recognize until they have been depleted." - Denis Waitley
+"Happiness is the highest form of health." - Dalai Lama
+
+# ==========================================
+# PHILOSOPHY & WISDOM
+# ==========================================
+"The only true wisdom is in knowing you know nothing." - Socrates
+"The unexamined life is not worth living." - Socrates
+"To find yourself, think for yourself." - Socrates
+"It is a shame for a man to grow old without seeing the beauty and strength of which his body is capable." - Socrates
+"Strong minds discuss ideas, average minds discuss events, weak minds discuss people." - Socrates
+"I cannot teach anybody anything. I can only make them think." - Socrates
+"There is only one good, knowledge, and one evil, ignorance." - Socrates
+"Education is the kindling of a flame, not the filling of a vessel." - Socrates
+"Wonder is the beginning of wisdom." - Socrates
+"He who is not contented with what he has, would not be contented with what he would like to have." - Socrates
+"Be kind, for everyone you meet is fighting a hard battle." - Plato
+"We can easily forgive a child who is afraid of the dark; the real tragedy of life is when men are afraid of the light." - Plato
+"The measure of a man is what he does with power." - Plato
+"No man is free who is not master of himself." - Epictetus
+"Knowing yourself is the beginning of all wisdom." - Aristotle
+"We are what we repeatedly do. Excellence, then, is not an act, but a habit." - Aristotle
+"It is the mark of an educated mind to be able to entertain a thought without accepting it." - Aristotle
+"Happiness depends upon ourselves." - Aristotle
+"The roots of education are bitter, but the fruit is sweet." - Aristotle
+"He who cannot be a good follower cannot be a good leader." - Aristotle
+"In the middle of difficulty lies opportunity." - Albert Einstein
+"Life is really simple, but we insist on making it complicated." - Confucius
+"It does not matter how slowly you go as long as you do not stop." - Confucius
+"The journey of a thousand miles begins with one step." - Lao Tzu
+"Nature does not hurry, yet everything is accomplished." - Lao Tzu
+"When I let go of what I am, I become what I might be." - Lao Tzu
+"Silence is a source of great strength." - Lao Tzu
+"The wise man does not lay up his own treasures. The more he gives to others, the more he has for his own." - Lao Tzu
+"A journey of a thousand miles begins with a single step." - Lao Tzu
+"He who knows others is wise. He who knows himself is enlightened." - Lao Tzu
+"The best time to plant a tree was 20 years ago. The second best time is now." - Chinese Proverb
+"Fall seven times, stand up eight." - Japanese Proverb
+"A smooth sea never made a skilled sailor." - Franklin D. Roosevelt
+"The mind is everything. What you think you become." - Buddha
+"Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment." - Buddha
+"Three things cannot be long hidden: the sun, the moon, and the truth." - Buddha
+"What we think, we become." - Buddha
+
+# ==========================================
+# MOTIVATION & MINDSET
+# ==========================================
+"Whether you think you can or you think you can't, you're right." - Henry Ford
+"The only impossible journey is the one you never begin." - Tony Robbins
+"Believe you can and you're halfway there." - Theodore Roosevelt
+"The only limit to our realization of tomorrow is our doubts of today." - Franklin D. Roosevelt
+"You miss 100% of the shots you don't take." - Wayne Gretzky
+"Everything you've ever wanted is on the other side of fear." - George Addair
+"Hardships often prepare ordinary people for an extraordinary destiny." - C.S. Lewis
+"The future belongs to those who believe in the beauty of their dreams." - Eleanor Roosevelt
+"It always seems impossible until it's done." - Nelson Mandela
+"What lies behind us and what lies before us are tiny matters compared to what lies within us." - Ralph Waldo Emerson
+"Do what you can, with what you have, where you are." - Theodore Roosevelt
+"If you want to lift yourself up, lift up someone else." - Booker T. Washington
+"The only person you are destined to become is the person you decide to be." - Ralph Waldo Emerson
+"Go confidently in the direction of your dreams. Live the life you have imagined." - Henry David Thoreau
+"Act as if what you do makes a difference. It does." - William James
+"Quality is not an act, it is a habit." - Aristotle
+"The pessimist sees difficulty in every opportunity. The optimist sees opportunity in every difficulty." - Winston Churchill
+"You must be the change you wish to see in the world." - Mahatma Gandhi
+"Live as if you were to die tomorrow. Learn as if you were to live forever." - Mahatma Gandhi
+"First they ignore you, then they laugh at you, then they fight you, then you win." - Mahatma Gandhi

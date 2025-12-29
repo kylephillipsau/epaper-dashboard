@@ -1,0 +1,15 @@
+[Unit]
+Description=E-Paper Dashboard Display
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/kyle/epaper-dashboard
+ExecStart=/home/kyle/epaper-dashboard/epaper-dashboard
+User=root
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

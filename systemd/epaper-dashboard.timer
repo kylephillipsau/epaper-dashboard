@@ -1,0 +1,14 @@
+[Unit]
+Description=Update E-Paper Dashboard hourly
+
+[Timer]
+# Run at the top of every hour
+OnCalendar=hourly
+# Also run 1 minute after boot
+OnBootSec=1min
+# Add some randomness to prevent thundering herd (0-5 min)
+RandomizedDelaySec=300
+Persistent=true
+
+[Install]
+WantedBy=timers.target

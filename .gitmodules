@@ -1,0 +1,3 @@
+[submodule "it8951"]
+	path = it8951
+	url = https://github.com/kylephillipsau/IT8951.git

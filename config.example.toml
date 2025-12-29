@@ -1,0 +1,27 @@
+# E-Paper Dashboard Configuration
+
+[display]
+vcom = 1480
+
+[caldav]
+# For iCloud Calendar:
+# 1. Generate app-specific password at https://appleid.apple.com
+# 2. URL format: https://caldav.icloud.com/{dsid}/calendars/{calendar}/
+#    - dsid: Your iCloud user ID (can be found via PROPFIND request)
+#    - calendar: Usually "home" for default calendar
+# 3. Username is your Apple ID email
+url = "https://caldav.icloud.com/YOUR_DSID/calendars/home/"
+username = "your-apple-id@icloud.com"
+password = "your-app-specific-password"
+
+# For other CalDAV servers, use their URL format
+
+[weather]
+# WeatherAPI.com
+api_key = "your-api-key"
+latitude = -33.8688
+longitude = 151.2093
+
+[quotes]
+# Path to quotes file (one quote per line, format: "Quote text" - Author)
+file = "quotes.txt"

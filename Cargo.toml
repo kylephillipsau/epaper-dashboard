@@ -1,0 +1,33 @@
+[package]
+name = "epaper-dashboard"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+it8951 = { path = "it8951" }
+image = "0.25"
+
+# Date/time
+chrono = "0.4"
+
+# HTTP client for CalDAV and weather
+reqwest = { version = "0.11", features = ["blocking", "json"] }
+
+# CalDAV/iCal parsing
+icalendar = "0.16"
+
+# Configuration
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
+
+# Weather API
+serde_json = "1.0"
+
+# Random quote selection
+rand = "0.8"
+
+# Error handling
+anyhow = "1.0"
+
+# Font rendering
+ab_glyph = "0.2"
