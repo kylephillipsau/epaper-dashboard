@@ -181,7 +181,7 @@ pub fn dashboard(
     // Draw each line of the quote, centered horizontally
     for (i, line) in wrapped.iter().take(3).enumerate() {
         let y = start_y + (i as u16 * quote_line_height) + (quote_font_size * 0.8) as u16;
-        let line_width = (line.len() as u16) * char_width;
+        let line_width = measure_text_width(&font, quote_font_size, line);
         let line_x = date_win_x + (events_width - line_width) / 2;
         draw_text(&mut fb, &font, line_x, y, quote_font_size, line);
     }
@@ -190,8 +190,7 @@ pub fn dashboard(
     if let Some(auth) = author {
         let author_y = start_y + total_quote_height + gap_before_author + (author_font_size * 0.8) as u16;
         let author_text = format!("— {}", auth);
-        let author_char_width = (author_font_size * 0.55) as u16;
-        let author_width = (author_text.len() as u16) * author_char_width;
+        let author_width = measure_text_width(&font, author_font_size, &author_text);
         let author_x = date_win_x + (events_width - author_width) / 2;
         draw_text(&mut fb, &font, author_x, author_y, author_font_size, &author_text);
     }
@@ -274,6 +273,22 @@ fn draw_apple_logo(fb: &mut Framebuffer, x: u16, y: u16) {
             }
         }
     }
+}
+
+/// Measure the actual rendered width of text using font metrics
+fn measure_text_width(font: &FontRef, size: f32, text: &str) -> u16 {
+    use ab_glyph::{Font, ScaleFont};
+
+    let scale = PxScale::from(size);
+    let scaled_font = font.as_scaled(scale);
+
+    let mut width = 0.0f32;
+    for ch in text.chars() {
+        let glyph_id = font.glyph_id(ch);
+        width += scaled_font.h_advance(glyph_id);
+    }
+
+    width as u16
 }
 
 /// Draw text onto the framebuffer using ab_glyph
