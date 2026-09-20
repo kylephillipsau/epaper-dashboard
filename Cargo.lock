@@ -901,6 +901,7 @@ dependencies = [
 [[package]]
 name = "it8951"
 version = "0.1.0"
+source = "git+https://github.com/kylephillipsau/IT8951.git?branch=master#392f434b6048489b8ad8702b4f155637d949be0c"
 dependencies = [
  "bitflags 2.10.0",
  "byteorder",

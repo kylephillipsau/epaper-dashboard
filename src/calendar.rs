@@ -1,7 +1,8 @@
 //! CalDAV calendar integration.
 
 use anyhow::{Context, Result};
-use chrono::{Local, NaiveDate};
+use chrono::{Local, NaiveDate, TimeZone, Utc};
+use std::time::Duration;
 use crate::config::CalDavConfig;
 
 #[derive(Debug, Clone)]
@@ -11,14 +12,22 @@ pub struct Event {
     pub end_time: Option<String>,
 }
 
-pub fn get_todays_events(config: &CalDavConfig) -> Result<Vec<Event>> {
-    let today = Local::now().date_naive();
+pub fn get_todays_events(config: &CalDavConfig, date: Option<NaiveDate>) -> Result<Vec<Event>> {
+    let today = date.unwrap_or_else(|| Local::now().date_naive());
 
     // Build CalDAV REPORT request for today's events
-    let client = reqwest::blocking::Client::new();
+    let client = reqwest::blocking::Client::builder()
+        .timeout(Duration::from_secs(20))
+        .build()?;
 
-    let start = format!("{}T00:00:00Z", today.format("%Y%m%d"));
-    let end = format!("{}T23:59:59Z", today.format("%Y%m%d"));
+    // The local day expressed in UTC, as the time-range filter requires.
+    let day_start = Local
+        .from_local_datetime(&today.and_hms_opt(0, 0, 0).unwrap())
+        .single()
+        .context("ambiguous local midnight")?;
+    let day_end = day_start + chrono::Duration::days(1);
+    let start = day_start.with_timezone(&Utc).format("%Y%m%dT%H%M%SZ").to_string();
+    let end = day_end.with_timezone(&Utc).format("%Y%m%dT%H%M%SZ").to_string();
 
     let report_body = format!(r#"<?xml version="1.0" encoding="utf-8" ?>
 <C:calendar-query xmlns:D="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav">

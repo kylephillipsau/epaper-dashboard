@@ -1,13 +1,10 @@
 [Unit]
-Description=Update E-Paper Dashboard hourly
+Description=Refresh the e-paper dashboard every 15 minutes
 
 [Timer]
-# Run at the top of every hour
-OnCalendar=hourly
-# Also run 1 minute after boot
-OnBootSec=1min
-# Add some randomness to prevent thundering herd (0-5 min)
-RandomizedDelaySec=300
+OnCalendar=*:0/15
+# Shortly after the user session starts, once Sway is up
+OnStartupSec=45s
 Persistent=true
 
 [Install]

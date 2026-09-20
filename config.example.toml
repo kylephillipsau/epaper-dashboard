@@ -1,7 +1,7 @@
 # E-Paper Dashboard Configuration
-
-[display]
-vcom = 1480
+#
+# The dashboard renders a PNG and sets it as the Sway wallpaper; paper-tty
+# (https://github.com/kylephillipsau/paper-tty-rs) shows the Sway output on the panel.
 
 [caldav]
 # For iCloud Calendar:
@@ -10,14 +10,13 @@ vcom = 1480
 #    - dsid: Your iCloud user ID (can be found via PROPFIND request)
 #    - calendar: Usually "home" for default calendar
 # 3. Username is your Apple ID email
+# Remove this section to run without a calendar.
 url = "https://caldav.icloud.com/YOUR_DSID/calendars/home/"
 username = "your-apple-id@icloud.com"
 password = "your-app-specific-password"
 
-# For other CalDAV servers, use their URL format
-
 [weather]
-# WeatherAPI.com
+# WeatherAPI.com. Remove this section to run without weather.
 api_key = "your-api-key"
 latitude = -33.8688
 longitude = 151.2093
@@ -25,3 +24,15 @@ longitude = 151.2093
 [quotes]
 # Path to quotes file (one quote per line, format: "Quote text" - Author)
 file = "quotes.txt"
+
+[output]
+# PNG path. Default: ~/.cache/epaper-dashboard/dashboard.png
+# png = "/home/kyle/.cache/epaper-dashboard/dashboard.png"
+# Render size. Default: the size of the first Sway output.
+# width = 1040
+# height = 785
+# Set the PNG as the Sway wallpaper after rendering (default true).
+apply_to_sway = true
+# Height of a bar along the top of the output (waybar). The dashboard's own menu
+# bar is skipped and the desktop starts below it. 0 = draw the classic menu bar.
+top_inset = 22

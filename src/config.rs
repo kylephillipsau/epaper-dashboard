@@ -6,15 +6,43 @@ use std::fs;
 
 #[derive(Debug, Deserialize)]
 pub struct Config {
-    pub display: DisplayConfig,
-    pub caldav: CalDavConfig,
-    pub weather: WeatherConfig,
+    /// Kept for old config files; the panel is driven by paper-tty now.
+    #[serde(default)]
+    #[allow(dead_code)]
+    pub display: Option<DisplayConfig>,
+    pub caldav: Option<CalDavConfig>,
+    pub weather: Option<WeatherConfig>,
     pub quotes: QuotesConfig,
+    #[serde(default)]
+    pub output: OutputConfig,
 }
 
 #[derive(Debug, Deserialize)]
 pub struct DisplayConfig {
-    pub vcom: u16,
+    #[allow(dead_code)]
+    pub vcom: Option<u16>,
+}
+
+/// Where the rendered dashboard goes.
+#[derive(Debug, Deserialize)]
+#[serde(default)]
+pub struct OutputConfig {
+    /// PNG path. Default: ~/.cache/epaper-dashboard/dashboard.png
+    pub png: Option<String>,
+    /// Size to render at. Default: the size of the first Sway output.
+    pub width: Option<u16>,
+    pub height: Option<u16>,
+    /// Set the rendered PNG as the Sway wallpaper after rendering.
+    pub apply_to_sway: bool,
+    /// Height of a bar (e.g. waybar) along the top of the output. When set, the
+    /// dashboard's own menu bar is not drawn and the desktop starts below it.
+    pub top_inset: u16,
+}
+
+impl Default for OutputConfig {
+    fn default() -> Self {
+        Self { png: None, width: None, height: None, apply_to_sway: true, top_inset: 0 }
+    }
 }
 
 #[derive(Debug, Deserialize)]

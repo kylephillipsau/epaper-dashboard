@@ -24,8 +24,9 @@ pub fn dashboard(
     height: u16,
     quote: &str,
     events: &[Event],
-    weather: &Weather,
+    weather: Option<&Weather>,
     date_override: Option<NaiveDate>,
+    top_inset: u16,
 ) -> Result<Framebuffer> {
     let mut fb = Framebuffer::new(width, height);
 
@@ -34,9 +35,10 @@ pub fn dashboard(
 
     let font = FontRef::try_from_slice(FONT_DATA)?;
 
-    // 5% padding for frame obstruction
-    let padding_x = (width as f32 * 0.05) as u16;
-    let padding_y = (height as f32 * 0.05) as u16;
+    // The frame is rendered at the visible size (paper-tty applies the bezel
+    // margins), so the page fills the whole canvas.
+    let padding_x = 0u16;
+    let padding_y = 0u16;
 
     let content_x = padding_x;
     let content_y = padding_y;
@@ -51,30 +53,38 @@ pub fn dashboard(
     fb.draw_rect(content_x + 1, content_y + 1, content_width - 2, content_height - 2, BLACK, false);
 
     // === MENU BAR (white strip at top) ===
-    let menu_y = content_y + 2;
-    fb.draw_rect(content_x + 2, menu_y, content_width - 4, MENU_BAR_HEIGHT, WHITE, true);
+    // When a real bar (waybar) occupies the top `top_inset` pixels it plays the
+    // menu bar's part and the drawn one is skipped.
+    let (desktop_y, desktop_height) = if top_inset > 0 {
+        let inset = top_inset.min(content_height / 4);
+        fb.draw_rect(content_x + 2, content_y + 2, content_width - 4, inset, WHITE, true);
+        fb.draw_line(content_x, content_y + inset, content_x + content_width - 1, content_y + inset, BLACK);
+        (content_y + inset + 1, content_height - inset - 4)
+    } else {
+        let menu_y = content_y + 2;
+        fb.draw_rect(content_x + 2, menu_y, content_width - 4, MENU_BAR_HEIGHT, WHITE, true);
 
-    // Menu bar bottom border
-    fb.draw_line(content_x, menu_y + MENU_BAR_HEIGHT, content_x + content_width - 1, menu_y + MENU_BAR_HEIGHT, BLACK);
+        // Menu bar bottom border
+        fb.draw_line(content_x, menu_y + MENU_BAR_HEIGHT, content_x + content_width - 1, menu_y + MENU_BAR_HEIGHT, BLACK);
 
-    // Draw Apple logo (centered vertically in menu bar)
-    draw_apple_logo(&mut fb, content_x + 12, menu_y + 6);
+        // Draw Apple logo (centered vertically in menu bar)
+        draw_apple_logo(&mut fb, content_x + 12, menu_y + 6);
 
-    // Draw menu items
-    let menu_text_y = menu_y + 20;
-    let mut menu_x = content_x + 45;
+        // Draw menu items
+        let menu_text_y = menu_y + 20;
+        let mut menu_x = content_x + 45;
 
-    draw_text(&mut fb, &font, menu_x, menu_text_y, 18.0, "File");
-    menu_x += 55;
-    draw_text(&mut fb, &font, menu_x, menu_text_y, 18.0, "Edit");
-    menu_x += 55;
-    draw_text(&mut fb, &font, menu_x, menu_text_y, 18.0, "View");
-    menu_x += 60;
-    draw_text(&mut fb, &font, menu_x, menu_text_y, 18.0, "Special");
+        draw_text(&mut fb, &font, menu_x, menu_text_y, 18.0, "File");
+        menu_x += 55;
+        draw_text(&mut fb, &font, menu_x, menu_text_y, 18.0, "Edit");
+        menu_x += 55;
+        draw_text(&mut fb, &font, menu_x, menu_text_y, 18.0, "View");
+        menu_x += 60;
+        draw_text(&mut fb, &font, menu_x, menu_text_y, 18.0, "Special");
 
-    // Desktop area starts below menu bar
-    let desktop_y = menu_y + MENU_BAR_HEIGHT + 1;
-    let desktop_height = content_height - MENU_BAR_HEIGHT - 4;
+        // Desktop area starts below menu bar
+        (menu_y + MENU_BAR_HEIGHT + 1, content_height - MENU_BAR_HEIGHT - 4)
+    };
 
     // Get date string
     let date_str = if let Some(date) = date_override {
@@ -101,33 +111,42 @@ pub fn dashboard(
     let weather_win_x = date_win_x + half_width + window_gap;
     draw_mac_window(&mut fb, &font, weather_win_x, top_row_y, half_width, top_row_height, "Weather");
 
-    // Weather icon
-    let icon_size = 50u16;
-    let icon_x = weather_win_x + half_width - icon_size - 20;
-    let icon_y = top_row_y + 35;
-    draw_weather_icon(&mut fb, icon_x, icon_y, icon_size, &weather.description);
+    match weather {
+        Some(weather) => {
+            // Weather icon
+            let icon_size = 50u16;
+            let icon_x = weather_win_x + half_width - icon_size - 20;
+            let icon_y = top_row_y + 35;
+            draw_weather_icon(&mut fb, icon_x, icon_y, icon_size, &weather.description);
 
-    // Weather text
-    let temp_str = format!("{}°", weather.temperature);
-    draw_text(&mut fb, &font, weather_win_x + 15, top_row_y + 55, 36.0, &temp_str);
-    draw_text(&mut fb, &font, weather_win_x + 15, top_row_y + 80, 16.0, &weather.description);
-    draw_text(&mut fb, &font, weather_win_x + 15, top_row_y + 98, 14.0, &format!("Feels like {}°", weather.feels_like));
+            // Weather text
+            let temp_str = format!("{}°", weather.temperature);
+            draw_text(&mut fb, &font, weather_win_x + 15, top_row_y + 55, 36.0, &temp_str);
+            draw_text(&mut fb, &font, weather_win_x + 15, top_row_y + 80, 16.0, &weather.description);
+            draw_text(&mut fb, &font, weather_win_x + 15, top_row_y + 98, 14.0, &format!("Feels like {}°", weather.feels_like));
+        }
+        None => {
+            draw_text(&mut fb, &font, weather_win_x + 15, top_row_y + 65, 18.0, "Weather unavailable");
+        }
+    }
 
-    // Middle: Events window (full width)
+    // Middle: Events window (full width), sized for a few lines; the quote gets the rest
     let events_y = top_row_y + top_row_height + window_gap;
-    let events_height = (desktop_height - window_margin * 2 - top_row_height - window_gap * 2) / 2 + 20;
+    let event_line_height = 32u16;
+    let max_events = 3usize;
+    let events_height = 45 + event_line_height * max_events as u16;
     let events_width = content_width - window_margin * 2;
 
     draw_mac_window(&mut fb, &font, date_win_x, events_y, events_width, events_height, "Today's Schedule");
 
     // Draw events
     let event_start_y = events_y + 45;
-    let event_line_height = 32u16;
 
     if events.is_empty() {
-        draw_text(&mut fb, &font, date_win_x + 20, event_start_y + 20, 20.0, "No events scheduled for today");
+        let msg = if date_override.is_some() { "No events scheduled" } else { "No events scheduled for today" };
+        draw_text(&mut fb, &font, date_win_x + 20, event_start_y + 20, 20.0, msg);
     } else {
-        for (i, event) in events.iter().take(5).enumerate() {
+        for (i, event) in events.iter().take(max_events).enumerate() {
             let y = event_start_y + (i as u16 * event_line_height);
             let event_text = if let Some(time) = &event.start_time {
                 format!("• {} - {}", time, event.summary)
@@ -153,36 +172,43 @@ pub fn dashboard(
         (quote.trim_matches('"').to_string(), None)
     };
 
-    // Quote text settings
-    let quote_font_size = 30.0f32;
-    let quote_line_height = 36u16;
-    let author_font_size = 16.0f32;
-    let author_height = 20u16;
-    let gap_before_author = 14u16;
-
-    // Calculate characters per line based on font size (approximate)
-    let char_width = (quote_font_size * 0.55) as u16;
-    let max_chars = ((events_width - 80) / char_width) as usize;
-    let wrapped = wrap_text(&quote_text, max_chars);
-    let num_lines = wrapped.len().min(3);
-
-    // Calculate total content height
-    let total_quote_height = (num_lines as u16) * quote_line_height;
-    let total_content_height = total_quote_height + gap_before_author + author_height;
-
-    // Available content area (after title bar)
+    // Quote: fill the window, pick the largest size (from a small ladder) at
+    // which the wrapped text fits, so short quotes are big and long ones still fit.
     let title_bar_height = 22u16;
+    let inner_x = date_win_x + 30;
+    let inner_w = events_width - 60;
     let content_area_top = quote_y + title_bar_height;
     let content_area_height = quote_height - title_bar_height;
+    let author_font_size = 24.0f32;
+    let author_height = 30u16;
+    let gap_before_author = 22u16;
 
-    // Center vertically
-    let start_y = content_area_top + (content_area_height - total_content_height) / 2;
+    let mut chosen: Option<(f32, u16, Vec<String>)> = None;
+    for &size in &[56.0f32, 50.0, 44.0, 40.0, 36.0, 32.0, 28.0, 24.0] {
+        let line_height = (size * 1.25) as u16;
+        let wrapped = wrap_text_measured(&font, size, &quote_text, inner_w);
+        let total = line_height * wrapped.len() as u16
+            + if author.is_some() { gap_before_author + author_height } else { 0 };
+        let widest = wrapped.iter().map(|l| measure_text_width(&font, size, l)).max().unwrap_or(0);
+        if total + 40 <= content_area_height && widest <= inner_w {
+            chosen = Some((size, line_height, wrapped));
+            break;
+        }
+    }
+    let (quote_font_size, quote_line_height, wrapped) = chosen.unwrap_or_else(|| {
+        (24.0, 30, wrap_text_measured(&font, 24.0, &quote_text, inner_w))
+    });
+
+    let total_quote_height = quote_line_height * wrapped.len() as u16;
+    let total_content_height = total_quote_height
+        + if author.is_some() { gap_before_author + author_height } else { 0 };
+    let start_y = content_area_top + content_area_height.saturating_sub(total_content_height) / 2;
 
     // Draw each line of the quote, centered horizontally
-    for (i, line) in wrapped.iter().take(3).enumerate() {
+    for (i, line) in wrapped.iter().enumerate() {
         let y = start_y + (i as u16 * quote_line_height) + (quote_font_size * 0.8) as u16;
         let line_width = measure_text_width(&font, quote_font_size, line);
-        let line_x = date_win_x + (events_width - line_width) / 2;
+        let line_x = inner_x + inner_w.saturating_sub(line_width) / 2;
         draw_text(&mut fb, &font, line_x, y, quote_font_size, line);
     }
 
@@ -191,7 +217,7 @@ pub fn dashboard(
         let author_y = start_y + total_quote_height + gap_before_author + (author_font_size * 0.8) as u16;
         let author_text = format!("— {}", auth);
         let author_width = measure_text_width(&font, author_font_size, &author_text);
-        let author_x = date_win_x + (events_width - author_width) / 2;
+        let author_x = inner_x + inner_w.saturating_sub(author_width) / 2;
         draw_text(&mut fb, &font, author_x, author_y, author_font_size, &author_text);
     }
 
@@ -325,6 +351,26 @@ fn draw_text(fb: &mut Framebuffer, font: &FontRef, x: u16, y: u16, size: f32, te
 }
 
 /// Wrap text to fit within a given character width
+/// Greedy word wrap using real glyph advances rather than a character estimate.
+fn wrap_text_measured(font: &FontRef, size: f32, text: &str, max_width: u16) -> Vec<String> {
+    let mut lines = Vec::new();
+    let mut current = String::new();
+    for word in text.split_whitespace() {
+        let candidate = if current.is_empty() { word.to_string() } else { format!("{} {}", current, word) };
+        if current.is_empty() || measure_text_width(font, size, &candidate) <= max_width {
+            current = candidate;
+        } else {
+            lines.push(std::mem::take(&mut current));
+            current = word.to_string();
+        }
+    }
+    if !current.is_empty() {
+        lines.push(current);
+    }
+    lines
+}
+
+#[allow(dead_code)]
 fn wrap_text(text: &str, max_width: usize) -> Vec<String> {
     let mut lines = Vec::new();
     let mut current_line = String::new();

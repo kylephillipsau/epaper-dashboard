@@ -40,7 +40,12 @@ pub fn get_current(config: &WeatherConfig) -> Result<Weather> {
         config.api_key, config.latitude, config.longitude
     );
 
-    let response: WeatherApiResponse = reqwest::blocking::get(&url)
+    let client = reqwest::blocking::Client::builder()
+        .timeout(std::time::Duration::from_secs(20))
+        .build()?;
+    let response: WeatherApiResponse = client
+        .get(&url)
+        .send()
         .with_context(|| "Failed to fetch weather data")?
         .json()
         .with_context(|| "Failed to parse weather response")?;

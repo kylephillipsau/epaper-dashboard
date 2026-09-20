@@ -4,7 +4,8 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-it8951 = { path = "it8951" }
+# Framebuffer + drawing primitives (the panel itself is driven by paper-tty)
+it8951 = { git = "https://github.com/kylephillipsau/IT8951.git", branch = "master" }
 image = "0.25"
 
 # Date/time
