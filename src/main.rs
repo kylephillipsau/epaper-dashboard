@@ -147,7 +147,13 @@ fn main() -> Result<()> {
 
     if args.apply.unwrap_or(config.output.apply_to_sway) && !(preview && args.apply != Some(true)) {
         match &sock {
-            Some(s) => apply_wallpaper(s, &out, changed)?,
+            // Not fatal: the marker is only written on success, so the next run
+            // applies it again, and today's picks still get saved below.
+            Some(s) => {
+                if let Err(e) = apply_wallpaper(s, &out, changed) {
+                    eprintln!("wallpaper: {:#}; will retry next run", e);
+                }
+            }
             None => eprintln!("No Sway socket found; wallpaper not set"),
         }
     }
@@ -207,12 +213,24 @@ fn apply_wallpaper(sock: &Path, png: &Path, changed: bool) -> Result<()> {
     if !changed && std::fs::read_to_string(&marker).ok().as_deref() == Some(stamp.as_str()) {
         return Ok(());
     }
-    let status = Command::new("swaymsg")
-        .args(["-s", sock.to_str().unwrap_or_default(), "output", "*", "bg", png.to_str().context("png path")?, "fill"])
-        .stdout(std::process::Stdio::null())
-        .status()
-        .context("running swaymsg output bg")?;
-    if !status.success() {
+    // Sway's own `exec` can start us before its output is ready, so try a few times.
+    let mut last = None;
+    for attempt in 0..5 {
+        if attempt > 0 {
+            std::thread::sleep(std::time::Duration::from_secs(1));
+        }
+        let status = Command::new("swaymsg")
+            .args(["-s", sock.to_str().unwrap_or_default(), "output", "*", "bg", png.to_str().context("png path")?, "fill"])
+            .stdout(std::process::Stdio::null())
+            .status()
+            .context("running swaymsg output bg")?;
+        if status.success() {
+            last = None;
+            break;
+        }
+        last = Some(status);
+    }
+    if let Some(status) = last {
         bail!("swaymsg output bg failed with {}", status);
     }
     let _ = std::fs::write(&marker, stamp);
