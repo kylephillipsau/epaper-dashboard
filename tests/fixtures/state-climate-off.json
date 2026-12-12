@@ -1,0 +1,42 @@
+{
+ "entity_id": "climate.ac_air_conditioner",
+ "state": "off",
+ "attributes": {
+  "hvac_modes": [
+   "off",
+   "cool",
+   "heat",
+   "dry",
+   "fan_only",
+   "auto"
+  ],
+  "temperature_unit": "°C",
+  "min_temp": 16,
+  "max_temp": 32,
+  "target_temp_step": 0.5,
+  "fan_modes": [
+   "auto",
+   "low",
+   "medium",
+   "high",
+   "turbo",
+   "silent"
+  ],
+  "swing_modes": [
+   "off",
+   "vertical",
+   "horizontal",
+   "both"
+  ],
+  "current_temperature": 25.0,
+  "temperature": 18.0,
+  "fan_mode": "auto",
+  "hvac_action": "off",
+  "swing_mode": "off",
+  "configured_hvac_mode": "cool",
+  "friendly_name": "air conditioner Air Conditioner",
+  "supported_features": 425
+ },
+ "last_changed": "2026-12-12T09:42:09.547939+00:00",
+ "last_updated": "2026-12-12T21:43:54.408442+00:00"
+}

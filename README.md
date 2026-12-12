@@ -1,73 +1,63 @@
 # E-Paper Dashboard
 
-A personal dashboard with a Classic Macintosh look: today's date, calendar events
-(CalDAV), the weather, and a quote. Written in Rust.
+A quiet page for the e-paper display in a Macintosh Classic II, drawn in the style of the
+classic Mac desktop: a public-domain print and a quote side by side, with a strip below
+showing the weather, the room temperature and the next sunrise or sunset. Written in Rust.
 
 It renders a greyscale PNG and sets it as the **Sway wallpaper**. The e-ink panel itself
 is driven by [paper-tty](https://github.com/kylephillipsau/paper-tty-rs), which mirrors a
-headless Sway session onto an IT8951 display. So the dashboard is what the shelf shows
-whenever no window is open; `Super+Enter` opens a terminal over it, and closing the
-terminal brings the dashboard back. Nothing here touches the display hardware.
+headless Sway session onto an IT8951 display. Nothing here touches the display hardware.
 
 ## How it fits together
 
 ```
-timer (every 15 min)
-  └─ epaper-dashboard ── CalDAV / weather / quotes ──► PNG ──► swaymsg output * bg
-                                                                    │
-                       Sway (headless) ◄────────────────────────────┘
-                         │  wlr-screencopy
-                       paper-tty ──► IT8951 ──► e-ink panel
+timer
+  └─ epaper-dashboard ── Home Assistant / art / quotes ──► PNG ──► swaymsg output * bg
+                                                                        │
+                         Sway (headless) ◄──────────────────────────────┘
+                           │  wlr-screencopy
+                         paper-tty ──► IT8951 ──► e-ink panel
 ```
 
-- The dashboard runs as a **user** systemd timer inside the same session as Sway.
-- Each data source fails soft: if the network is down, the page still renders with
-  "Weather unavailable" / no events rather than leaving the shelf blank.
+- **Art and quote** change once a day, at midnight. Both are drawn from a shuffled bag,
+  so nothing repeats until everything has been shown. The next day's art is downloaded
+  ahead of time, so a network outage at midnight keeps a picture on the page.
+- **The strip** reads Home Assistant: the met.no forecast (now, today's high and when
+  rain is due), the indoor temperature and air conditioner, and the sun. Temperatures
+  only change on the page once they move a whole degree.
+- **Mostly static.** The page is redrawn only when its pixels change, so the panel
+  refreshes a few times an hour at most rather than every time the timer fires.
+- **Fails soft.** If Home Assistant or the network is down, the page still renders,
+  with "—" in place of missing values.
 - The render size is taken from Sway's first output (1040×785 on the 9.7" panel with
-  paper-tty's margins), so the page always fits the visible area.
-- With `top_inset = 22`, waybar acts as the menu bar and the drawn one is skipped.
+  paper-tty's margins).
 
-## Setup on the Pi
+## Deployment
 
-Prerequisites: a working paper-tty Sway session (see its README), Rust on the Pi, and
-`libssl-dev` (`sudo apt install libssl-dev`).
+On `macclassic` the dashboard is deployed by the homelab Ansible repo: it clones this
+repo at a pinned commit, builds with `cargo build --release --locked`, and installs a
+user systemd timer in the same session as Sway. Keep `Cargo.lock` committed.
+
+To run it elsewhere: a working paper-tty Sway session, Rust, and `libssl-dev`.
 
 ```bash
-# On your machine
 git clone https://github.com/kylephillipsau/epaper-dashboard.git
 cd epaper-dashboard
-cp config.example.toml config.toml   # fill in CalDAV / weather; both optional
-./deploy.sh --config --quotes --setup
+cp config.example.toml config.toml   # add a Home Assistant token, or remove that section
+cargo build --release
 ```
-
-`deploy.sh` rsyncs the source to the Pi (`SSH_HOST`, default `macclassic`), builds it
-there, and with `--setup` installs and starts the user timer. Later deploys just need
-`./deploy.sh`.
-
-For the wallpaper to be visible, the Sway config should not launch a window at start.
-In `/etc/paper-tty/sway-eink.conf` keep `exec waybar` but remove `exec foot` and
-`exec swaylock`; `bindsym $mod+Return exec foot` stays for when you want a terminal.
-
-For a mostly static page, paper-tty's default of DU for changes plus a GL16 cleanup a
-second later is fine; the page settles into full greyscale after each refresh.
 
 ## Running by hand
 
 ```bash
-epaper-dashboard                      # render + set wallpaper
-epaper-dashboard --no-apply --out /tmp/preview.png --size 1040x785
-epaper-dashboard --tomorrow           # preview tomorrow's schedule
-epaper-dashboard 2026-12-25
+epaper-dashboard                                   # render, set wallpaper, save state
+epaper-dashboard --out /tmp/preview.png --size 1040x785
+epaper-dashboard --out /tmp/p.png --quote 17 --art 108501
+epaper-dashboard --out /tmp/p.png 2026-12-25       # as it would look on that day
 ```
 
-## Service management
-
-```bash
-systemctl --user start epaper-dashboard          # refresh now
-journalctl --user -u epaper-dashboard -f         # logs
-systemctl --user list-timers epaper-dashboard.timer
-systemctl --user disable --now epaper-dashboard.timer
-```
+Previews (`--out`, `--no-apply`, a date, `--quote` or `--art`) never change the saved
+state or the cache.
 
 ## Configuration
 
@@ -75,10 +65,15 @@ See `config.example.toml`:
 
 | Section | Keys | Notes |
 |---|---|---|
-| `[caldav]` | `url`, `username`, `password` | iCloud, Google, or any CalDAV server. Omit the section to skip. The day's time range is sent in UTC for the local day. |
-| `[weather]` | `api_key`, `latitude`, `longitude` | [weatherapi.com](https://weatherapi.com); free tier is plenty for a 15-minute timer. Omit to skip. |
-| `[quotes]` | `file` | One quote per line: `"Quote text" - Author`. A random one each render. |
-| `[output]` | `png`, `width`, `height`, `apply_to_sway`, `top_inset` | All optional; defaults render at the Sway output size to `~/.cache/epaper-dashboard/dashboard.png`. |
+| `[home_assistant]` | `token`, plus optional `url` and entity IDs | A long-lived token from a non-admin user. Omit the section to skip. |
+| `[art]` | `file`, `cache_dir`, `max_mb` | `art.toml` lists the prints. Images come from the Cleveland Museum of Art's open-access collection (CC0). |
+| `[quotes]` | `file` | One per line: `"Quote text" - Author`, optionally ` \| Source`. |
+| `[output]` | `png`, `width`, `height`, `apply_to_sway`, `top_inset` | All optional. |
+
+Weather icons are 24×24 pixel art in `src/icons.txt`, built from the parts in
+`tools/icons.py`. `tools/art_candidates.py` searches the museum's API for new prints.
+
+Fonts are DejaVu (see `fonts/LICENSE`).
 
 ## License
 

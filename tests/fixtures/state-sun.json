@@ -1,0 +1,12 @@
+{
+ "entity_id": "sun.sun",
+ "state": "above_horizon",
+ "attributes": {
+  "next_rising": "2026-12-13T18:50:39.800812+00:00",
+  "next_setting": "2026-12-13T09:35:28.616585+00:00",
+  "rising": true,
+  "friendly_name": "Sun"
+ },
+ "last_changed": "2026-12-12T18:48:35.034430+00:00",
+ "last_updated": "2026-12-12T22:14:54.291465+00:00"
+}

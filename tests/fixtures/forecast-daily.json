@@ -1,0 +1,42 @@
+{
+ "changed_states": [],
+ "service_response": {
+  "weather.forecast_home": {
+   "forecast": [
+    {
+     "condition": "rainy",
+     "datetime": "2026-12-13T01:00:00+00:00",
+     "wind_bearing": 233.9,
+     "uv_index": 12.9,
+     "temperature": 30.3,
+     "templow": 20.7,
+     "wind_speed": 19.1,
+     "precipitation": 1.9,
+     "humidity": 37
+    },
+    {
+     "condition": "partlycloudy",
+     "datetime": "2026-12-14T01:00:00+00:00",
+     "wind_bearing": 242.0,
+     "uv_index": 12.6,
+     "temperature": 24.3,
+     "templow": 14.9,
+     "wind_speed": 15.5,
+     "precipitation": 0.0,
+     "humidity": 63
+    },
+    {
+     "condition": "cloudy",
+     "datetime": "2026-12-15T01:00:00+00:00",
+     "wind_bearing": 235.0,
+     "uv_index": 12.3,
+     "temperature": 21.9,
+     "templow": 12.2,
+     "wind_speed": 15.5,
+     "precipitation": 0.0,
+     "humidity": 64
+    }
+   ]
+  }
+ }
+}

@@ -1,9 +1,0 @@
-[Unit]
-Description=Render the e-paper dashboard and set it as the Sway wallpaper
-# Runs inside the user session; needs the Sway socket in $XDG_RUNTIME_DIR.
-After=sway-eink.service
-
-[Service]
-Type=oneshot
-WorkingDirectory=%h/epaper-dashboard
-ExecStart=%h/epaper-dashboard/target/release/epaper-dashboard
