@@ -1,242 +1,272 @@
-# ==========================================
-# STOIC PHILOSOPHY - Marcus Aurelius
-# ==========================================
-"You have power over your mind, not outside events. Realize this, and you will find strength." - Marcus Aurelius
-"The happiness of your life depends upon the quality of your thoughts." - Marcus Aurelius
-"Waste no more time arguing about what a good man should be. Be one." - Marcus Aurelius
-"Very little is needed to make a happy life; it is all within yourself, in your way of thinking." - Marcus Aurelius
-"The soul becomes dyed with the color of its thoughts." - Marcus Aurelius
-"If it is not right, do not do it. If it is not true, do not say it." - Marcus Aurelius
-"Never let the future disturb you. You will meet it with the same weapons of reason." - Marcus Aurelius
-"The object of life is not to be on the side of the majority, but to escape finding oneself in the ranks of the insane." - Marcus Aurelius
-"Accept the things to which fate binds you, and love the people with whom fate brings you together." - Marcus Aurelius
-"When you arise in the morning, think of what a precious privilege it is to be alive." - Marcus Aurelius
-"The best revenge is not to be like your enemy." - Marcus Aurelius
-"It is not death that a man should fear, but he should fear never beginning to live." - Marcus Aurelius
-"How much time he gains who does not look to see what his neighbor says or does." - Marcus Aurelius
-"Confine yourself to the present." - Marcus Aurelius
-"Everything we hear is an opinion, not a fact. Everything we see is a perspective, not the truth." - Marcus Aurelius
-"Look back over the past, with its changing empires that rose and fell, and you can foresee the future too." - Marcus Aurelius
-"Begin each day by telling yourself: Today I shall meet with interference, ingratitude, insolence, disloyalty, ill-will, and selfishness." - Marcus Aurelius
-"Our life is what our thoughts make it." - Marcus Aurelius
-"Receive without conceit, release without struggle." - Marcus Aurelius
-"The impediment to action advances action. What stands in the way becomes the way." - Marcus Aurelius
-"Loss is nothing else but change, and change is Nature's delight." - Marcus Aurelius
-"Do not act as if you had ten thousand years to live." - Marcus Aurelius
-"Dwell on the beauty of life. Watch the stars, and see yourself running with them." - Marcus Aurelius
-"Think of yourself as dead. You have lived your life. Now take what's left and live it properly." - Marcus Aurelius
-"No man is free who is not master of himself." - Marcus Aurelius
+# Quotes for the e-paper dashboard: one per line, "Text" - Author | Source.
+# Every quote is checked word for word against its source by tools/quotes_check.py;
+# the sources are listed in tools/quote_sources.toml.
 
-# ==========================================
-# STOIC PHILOSOPHY - Seneca
-# ==========================================
-"We suffer more often in imagination than in reality." - Seneca
-"Luck is what happens when preparation meets opportunity." - Seneca
-"It is not that we have a short time to live, but that we waste a lot of it." - Seneca
-"Difficulties strengthen the mind, as labor does the body." - Seneca
-"While we wait for life, life passes." - Seneca
-"True happiness is to enjoy the present, without anxious dependence upon the future." - Seneca
-"He who is brave is free." - Seneca
-"We are more often frightened than hurt; and we suffer more from imagination than from reality." - Seneca
-"Begin at once to live, and count each separate day as a separate life." - Seneca
-"As is a tale, so is life: not how long it is, but how good it is, is what matters." - Seneca
-"If a man knows not to which port he sails, no wind is favorable." - Seneca
-"It is not the man who has too little that is poor, but the one who hankers after more." - Seneca
-"Sometimes even to live is an act of courage." - Seneca
-"Hang on to your youthful enthusiasms – you'll be able to use them better when you're older." - Seneca
-"The whole future lies in uncertainty: live immediately." - Seneca
-"Wealth is the slave of a wise man and the master of a fool." - Seneca
-"Religion is regarded by the common people as true, by the wise as false, and by rulers as useful." - Seneca
-"Associate with people who are likely to improve you." - Seneca
-"No man was ever wise by chance." - Seneca
-"Life is long if you know how to use it." - Seneca
-"Every new beginning comes from some other beginning's end." - Seneca
-"Throw me to the wolves and I will return leading the pack." - Seneca
-"A gem cannot be polished without friction, nor a man perfected without trials." - Seneca
-"Ignorance is the cause of fear." - Seneca
-"The greatest blessings of mankind are within us and within our reach." - Seneca
+# Marcus Aurelius
+"It is possible for a man to live in a palace without wanting either guards or embroidered dresses, or torches and statues, and such-like show." - Marcus Aurelius | Meditations I.17 · tr. George Long (1862)
+"Begin the morning by saying to thyself, I shall meet with the busybody, the ungrateful, arrogant, deceitful, envious, unsocial." - Marcus Aurelius | Meditations II.1 · tr. George Long (1862)
+"Through not observing what is in the mind of another a man has seldom been seen to be unhappy; but those who do not observe the movements of their own minds must of necessity be unhappy." - Marcus Aurelius | Meditations II.8 · tr. George Long (1862)
+"A man then must stand erect, not be kept erect by others." - Marcus Aurelius | Meditations III.5 · tr. George Long (1862)
+"The universe is transformation: life is opinion." - Marcus Aurelius | Meditations IV.3 · tr. George Long (1862)
+"Do not act as if thou wert going to live ten thousand years. Death hangs over thee. While thou livest, while it is in thy power, be good." - Marcus Aurelius | Meditations IV.17 · tr. George Long (1862)
+"How much trouble he avoids who does not look to see what his neighbor says or does or thinks, but only to what he does himself, that it may be just and pure." - Marcus Aurelius | Meditations IV.18 · tr. George Long (1862)
+"Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it." - Marcus Aurelius | Meditations IV.49 · tr. George Long (1862)
+"Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts." - Marcus Aurelius | Meditations V.16 · tr. George Long (1862)
+"Nothing happens to any man which he is not formed by nature to bear." - Marcus Aurelius | Meditations V.18 · tr. George Long (1862)
+"That which is a hindrance is made a furtherance to an act; and that which is an obstacle on the road helps us on this road." - Marcus Aurelius | Meditations V.20 · tr. George Long (1862)
+"The best way of avenging thyself is not to become like [the wrong-doer]." - Marcus Aurelius | Meditations VI.6 · tr. George Long (1862)
+"If any man is able to convince me and show me that I do not think or act right, I will gladly change; for I seek the truth, by which no man was ever injured." - Marcus Aurelius | Meditations VI.21 · tr. George Long (1862)
+"Adapt thyself to the things with which thy lot has been cast: and the men among whom thou hast received thy portion, love them, but do it truly [sincerely]." - Marcus Aurelius | Meditations VI.39 · tr. George Long (1862)
+"That which is not good for the swarm, neither is it good for the bee." - Marcus Aurelius | Meditations VI.54 · tr. George Long (1862)
+"Let not future things disturb thee, for thou wilt come to them, if it shall be necessary, having with thee the same reason which now thou usest for present things." - Marcus Aurelius | Meditations VII.8 · tr. George Long (1862)
+"Wipe out the imagination. Stop the pulling of the strings. Confine thyself to the present." - Marcus Aurelius | Meditations VII.29 · tr. George Long (1862)
+"Look round at the courses of the stars, as if thou wert going along with them." - Marcus Aurelius | Meditations VII.47 · tr. George Long (1862)
+"Consider the past,--such great changes of political supremacies; thou mayest foresee also the things which will be." - Marcus Aurelius | Meditations VII.49 · tr. George Long (1862)
+"Consider thyself to be dead, and to have completed thy life up to the present time; and live according to nature the remainder which is allowed thee." - Marcus Aurelius | Meditations VII.56 · tr. George Long (1862)
+"Very little indeed is necessary for living a happy life." - Marcus Aurelius | Meditations VII.67 · tr. George Long (1862)
+"Thou sufferest this justly: for thou choosest rather to become good to-morrow than to be good to-day." - Marcus Aurelius | Meditations VIII.22 · tr. George Long (1862)
+"Receive [wealth or prosperity] without arrogance; and be ready to let it go." - Marcus Aurelius | Meditations VIII.33 · tr. George Long (1862)
+"If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgment about it. And it is in thy power to wipe out this judgment now." - Marcus Aurelius | Meditations VIII.47 · tr. George Long (1862)
+"Men exist for the sake of one another. Teach them then, or bear with them." - Marcus Aurelius | Meditations VIII.59 · tr. George Long (1862)
+"To-day I have got out of all trouble, or rather I have cast out all trouble, for it was not outside, but within and in my opinions." - Marcus Aurelius | Meditations IX.13 · tr. George Long (1862)
+"Loss is nothing else than change. But the universal nature delights in change." - Marcus Aurelius | Meditations IX.35 · tr. George Long (1862)
+"No longer talk at all about the kind of man that a good man ought to be, but be such." - Marcus Aurelius | Meditations X.16 · tr. George Long (1862)
+"When thou art offended at any man's fault, forthwith turn to thyself and reflect in what like manner thou dost err thyself." - Marcus Aurelius | Meditations X.30 · tr. George Long (1862)
+"Have I done something for the general interest? Well then, I have had my reward." - Marcus Aurelius | Meditations XI.4 · tr. George Long (1862)
+"Neither in writing nor in reading wilt thou be able to lay down rules for others before thou shalt have first learned to obey rules thyself. Much more is this so in life." - Marcus Aurelius | Meditations XI.29 · tr. George Long (1862)
+"I have often wondered how it is that every man loves himself more than all the rest of men, but yet sets less value on his own opinion of himself than on the opinion of others." - Marcus Aurelius | Meditations XII.4 · tr. George Long (1862)
+"Practise thyself even in the things which thou despairest of accomplishing." - Marcus Aurelius | Meditations XII.6 · tr. George Long (1862)
+"If it is not right, do not do it: if it is not true, do not say it." - Marcus Aurelius | Meditations XII.17 · tr. George Long (1862)
 
-# ==========================================
-# STOIC PHILOSOPHY - Epictetus
-# ==========================================
-"It's not what happens to you, but how you react to it that matters." - Epictetus
-"First say to yourself what you would be; and then do what you have to do." - Epictetus
-"Man is not worried by real problems so much as by his imagined anxieties about real problems." - Epictetus
-"Wealth consists not in having great possessions, but in having few wants." - Epictetus
-"No man is free who is not master of himself." - Epictetus
-"Make the best use of what is in your power, and take the rest as it happens." - Epictetus
-"Don't explain your philosophy. Embody it." - Epictetus
-"He is a wise man who does not grieve for the things which he has not, but rejoices for those which he has." - Epictetus
-"Circumstances don't make the man, they only reveal him to himself." - Epictetus
-"Freedom is the only worthy goal in life. It is won by disregarding things that lie beyond our control." - Epictetus
-"Only the educated are free." - Epictetus
-"Caretake this moment. Immerse yourself in its particulars." - Epictetus
-"Any person capable of angering you becomes your master." - Epictetus
-"If you want to improve, be content to be thought foolish and stupid." - Epictetus
-"People are not disturbed by things, but by the views they take of them." - Epictetus
-"You are a little soul carrying around a corpse." - Epictetus
-"The key is to keep company only with people who uplift you." - Epictetus
-"Seek not the good in external things; seek it in yourselves." - Epictetus
-"Know, first, who you are, and then adorn yourself accordingly." - Epictetus
-"Other people's views and troubles can be contagious. Don't sabotage yourself." - Epictetus
+# Seneca
+"Nothing, Lucilius, is ours, except time." - Seneca | Moral Letters to Lucilius, Letter 1 · tr. Richard M. Gummere (1917–25)
+"While we are postponing, life speeds by." - Seneca | Moral Letters to Lucilius, Letter 1 · tr. Richard M. Gummere (1917–25)
+"Everywhere means nowhere. When a person spends all his time in foreign travel, he ends by having many acquaintances, but no friends." - Seneca | Moral Letters to Lucilius, Letter 2 · tr. Richard M. Gummere (1917–25)
+"It is not the man who has too little, but the man who craves more, that is poor." - Seneca | Moral Letters to Lucilius, Letter 2 · tr. Richard M. Gummere (1917–25)
+"Ponder for a long time whether you shall admit a given person to your friendship; but when you have decided to admit him, welcome him with all your heart and soul." - Seneca | Moral Letters to Lucilius, Letter 3 · tr. Richard M. Gummere (1917–25)
+"I feel, my dear Lucilius, that I am being not only reformed, but transformed." - Seneca | Moral Letters to Lucilius, Letter 6 · tr. Richard M. Gummere (1917–25)
+"Associate with those who will make a better man of you. Welcome those whom you yourself can improve. The process is mutual; for men learn while they teach." - Seneca | Moral Letters to Lucilius, Letter 7 · tr. Richard M. Gummere (1917–25)
+"There are more things, Lucilius, likely to frighten us than there are to crush us; we suffer more often in imagination than in reality." - Seneca | Moral Letters to Lucilius, Letter 13 · tr. Richard M. Gummere (1917–25)
+"Philosophy teaches us to act, not to speak." - Seneca | Moral Letters to Lucilius, Letter 20 · tr. Richard M. Gummere (1917–25)
+"Your greatest difficulty is with yourself; for you are your own stumbling-block." - Seneca | Moral Letters to Lucilius, Letter 21 · tr. Richard M. Gummere (1917–25)
+"You need a change of soul rather than a change of climate." - Seneca | Moral Letters to Lucilius, Letter 28 · tr. Richard M. Gummere (1917–25)
+"Work is the sustenance of noble minds." - Seneca | Moral Letters to Lucilius, Letter 31 · tr. Richard M. Gummere (1917–25)
+"Truth lies open for all; it has not yet been monopolized." - Seneca | Moral Letters to Lucilius, Letter 33 · tr. Richard M. Gummere (1917–25)
+"You must live for your neighbour, if you would live for yourself." - Seneca | Moral Letters to Lucilius, Letter 48 · tr. Richard M. Gummere (1917–25)
+"Let us greedily enjoy our friends, because we do not know how long this privilege will be ours." - Seneca | Moral Letters to Lucilius, Letter 63 · tr. Richard M. Gummere (1917–25)
+"When a man does not know what harbour he is making for, no wind is the right wind." - Seneca | Moral Letters to Lucilius, Letter 71 · tr. Richard M. Gummere (1917–25)
+"Wisdom comes haphazard to no man." - Seneca | Moral Letters to Lucilius, Letter 76 · tr. Richard M. Gummere (1917–25)
+"It is with life as it is with a play,—it matters not how long the action is spun out, but how good the acting is." - Seneca | Moral Letters to Lucilius, Letter 77 · tr. Richard M. Gummere (1917–25)
+"Sometimes it is an act of bravery even to live." - Seneca | Moral Letters to Lucilius, Letter 78 · tr. Richard M. Gummere (1917–25)
+"Lies are thin stuff; they are transparent, if you examine them with care." - Seneca | Moral Letters to Lucilius, Letter 79 · tr. Richard M. Gummere (1917–25)
+"All that goes to make you a good man lies within yourself." - Seneca | Moral Letters to Lucilius, Letter 80 · tr. Richard M. Gummere (1917–25)
+"It is tragic for the soul to be apprehensive of the future and wretched in anticipation of wretchedness." - Seneca | Moral Letters to Lucilius, Letter 98 · tr. Richard M. Gummere (1917–25)
+"Begin at once to live, and count each separate day as a separate life." - Seneca | Moral Letters to Lucilius, Letter 101 · tr. Richard M. Gummere (1917–25)
+"Just as we suffer from excess in all things, so we suffer from excess in literature; thus we learn our lessons, not for life, but for the lecture-room." - Seneca | Moral Letters to Lucilius, Letter 106 · tr. Richard M. Gummere (1917–25)
+"We do not receive a short life, but we make it a short one, and we are not poor in days, but wasteful of them." - Seneca | On the Shortness of Life, ch. 1 · tr. Aubrey Stewart (1889)
+"Life is long enough, if you know how to use it." - Seneca | On the Shortness of Life, ch. 2 · tr. Aubrey Stewart (1889)
+"One’s whole life must be spent in learning how to live, and, which may perhaps surprise you more, one’s whole life must be spent in learning how to die." - Seneca | On the Shortness of Life, ch. 7 · tr. Aubrey Stewart (1889)
+"Everything future is uncertain: live now straightway." - Seneca | On the Shortness of Life, ch. 9 · tr. Aubrey Stewart (1889)
+"Nothing, therefore, is more important than that we should not, like sheep, follow the flock that has gone before us, and thus proceed not whither we ought, but whither the rest are going." - Seneca | On the Happy Life, ch. 1 · tr. Aubrey Stewart (1889)
+"Riches are slaves in the house of a wise man, but masters in that of a fool." - Seneca | On the Happy Life, ch. 26 · tr. Aubrey Stewart (1889)
+"Nothing delights the mind so much as faithful and pleasant friendship." - Seneca | On Tranquillity of Mind, ch. 7 · tr. Aubrey Stewart (1889)
+"It is better to be scorned for one’s simplicity than to bear the burden of unceasing hypocrisy." - Seneca | On Tranquillity of Mind, ch. 17 · tr. Aubrey Stewart (1889)
+"The greatest remedy for anger is delay." - Seneca | On Anger, Book II, ch. 29 · tr. Aubrey Stewart (1889)
+"Fire tries gold, misfortune tries brave men." - Seneca | On Providence, ch. 5 · tr. Aubrey Stewart (1889)
+"The best thing of all is to anticipate a person's wishes; the next, to follow them." - Seneca | On Benefits, Book II, ch. 1 · tr. Aubrey Stewart (1887)
+"A lingering consent is but a form of denial." - Seneca | On Benefits, Book II, ch. 5 · tr. Aubrey Stewart (1887)
+"He who receives a benefit with gratitude, repays the first instalment of it." - Seneca | On Benefits, Book II, ch. 22 · tr. Aubrey Stewart (1887)
+"He who depends upon what is uncertain can rely confidently upon nothing." - Seneca | On Benefits, Book VII, ch. 2 · tr. Aubrey Stewart (1887)
 
-# ==========================================
-# STOIC PHILOSOPHY - Other Stoics
-# ==========================================
-"We cannot choose our external circumstances, but we can always choose how we respond to them." - Epictetus
-"The mind that is anxious about future events is miserable." - Seneca
-"Fate leads the willing and drags along the reluctant." - Cleanthes
-"Live according to nature." - Zeno of Citium
-"Man conquers the world by conquering himself." - Zeno of Citium
-"Well-being is realized by small steps, but is truly no small thing." - Zeno of Citium
-"Steel your sensibilities, so that life shall hurt you as little as possible." - Zeno of Citium
-"The goal of life is living in agreement with Nature." - Zeno of Citium
-"No evil is honorable, but death is honorable; therefore death is not evil." - Zeno of Citium
-"Better to trip with the feet than with the tongue." - Zeno of Citium
+# Epictetus and the early Stoics
+"Men are disturbed not by the things which happen, but by the opinions about the things." - Epictetus | Enchiridion 5 · tr. George Long (1877)
+"Seek not that the things which happen should happen as you wish; but wish the things which happen to be as they are, and you will have a tranquil flow of life." - Epictetus | Enchiridion 8 · tr. George Long (1877)
+"If you would improve, submit to be considered without sense and foolish with respect to externals." - Epictetus | Enchiridion 13 · tr. George Long (1877)
+"You can be invincible, if you enter into no contest in which it is not in your power to conquer." - Epictetus | Enchiridion 19 · tr. George Long (1877)
+"Everything has two handles, the one by which it may be borne, the other by which it may not." - Epictetus | Enchiridion 43 · tr. George Long (1877)
+"At a banquet do not say how a man ought to eat, but eat as you ought to eat." - Epictetus | Enchiridion 46 · tr. George Long (1877)
+"You, though you are not yet a Socrates, ought to live as one who wishes to be a Socrates." - Epictetus | Enchiridion 50 · tr. George Long (1877)
+"You may fetter my leg, but my will not even Zeus himself can overpower." - Epictetus | Discourses I.1 · tr. George Long (1877)
+"Nothing great, said Epictetus, is produced suddenly, since not even the grape or the fig is." - Epictetus | Discourses I.15 · tr. George Long (1877)
+"Do not admire your clothes, and then you will not be angry with the thief." - Epictetus | Discourses · tr. George Long (1877)
+"It is circumstances (difficulties) which show what men are." - Epictetus | Discourses · tr. George Long (1877)
+"We must not believe the many, who say that free persons only ought to be educated, but we should rather believe the philosophers who say that the educated only are free." - Epictetus | Discourses II.1 · tr. George Long (1877)
+"It is impossible for a man to begin to learn that which he thinks that he knows." - Epictetus | Discourses · tr. George Long (1877)
+"If you would be a good reader, read; if a writer, write." - Epictetus | Discourses · tr. George Long (1877)
+"Let us examine one another: if I have any bad opinion, take it away; if you have any, show it." - Epictetus | Discourses III.9 · tr. George Long (1877)
+"If you are anything, both walk alone and talk to yourself, and do not hide yourself in the chorus." - Epictetus | Discourses · tr. George Long (1877)
+"It is impossible that a man can keep company with one who is covered with soot without being partaker of the soot himself." - Epictetus | Discourses III.16 · tr. George Long (1877)
+"We must not get rid of poverty, but of the opinion about poverty, and then we shall be happy." - Epictetus | Discourses III.17 · tr. George Long (1877)
+"Seek not the good in things external; seek it in yourselves: if you do not, you will not find it." - Epictetus | Discourses · tr. George Long (1877)
+"Freedom is acquired not by the full possession of the things which are desired, but by removing the desire." - Epictetus | Discourses IV.1 · tr. George Long (1877)
+"If it is good to use attention tomorrow, how much better is it to do so today?" - Epictetus | Discourses · tr. George Long (1877)
+"I now find that I made a prosperous voyage when I was wrecked." - Zeno of Citium | Diogenes Laertius, Lives of the Philosophers VII.1 · tr. C. D. Yonge (1853)
+"This is the reason why we have two ears and only one mouth, that we may hear more and speak less." - Zeno of Citium | Diogenes Laertius, Lives of the Philosophers VII.1 · tr. C. D. Yonge (1853)
+"The proper way to take hold of philosophers is by the ears." - Zeno of Citium | Diogenes Laertius, Lives of the Philosophers VII.1 · tr. C. D. Yonge (1853)
+"Better to trip with the feet, than with the tongue." - Zeno of Citium | Diogenes Laertius, Lives of the Philosophers VII.1 · tr. C. D. Yonge (1853)
+"The Peripatetics were in the same condition as lyres, which though they utter sweet notes, do not hear themselves." - Cleanthes | Diogenes Laertius, Lives of the Philosophers VII.5 · tr. C. D. Yonge (1853)
 
-# ==========================================
-# TECH & ENTREPRENEURSHIP
-# ==========================================
-"The only way to do great work is to love what you do." - Steve Jobs
-"Stay hungry, stay foolish." - Steve Jobs
-"Innovation distinguishes between a leader and a follower." - Steve Jobs
-"Your time is limited, don't waste it living someone else's life." - Steve Jobs
-"Design is not just what it looks like and feels like. Design is how it works." - Steve Jobs
-"Move fast and break things. Unless you are breaking stuff, you are not moving fast enough." - Mark Zuckerberg
-"The biggest risk is not taking any risk." - Mark Zuckerberg
-"Done is better than perfect." - Sheryl Sandberg
-"If you're offered a seat on a rocket ship, don't ask what seat. Just get on." - Sheryl Sandberg
-"Chase the vision, not the money; the money will end up following you." - Tony Hsieh
-"Ideas are easy. Implementation is hard." - Guy Kawasaki
-"Your most unhappy customers are your greatest source of learning." - Bill Gates
-"It's fine to celebrate success but it is more important to heed the lessons of failure." - Bill Gates
-"Success is a lousy teacher. It seduces smart people into thinking they can't lose." - Bill Gates
-"The way to get started is to quit talking and begin doing." - Walt Disney
-"I have not failed. I've just found 10,000 ways that won't work." - Thomas Edison
-"Genius is one percent inspiration and ninety-nine percent perspiration." - Thomas Edison
-"The best way to predict the future is to invent it." - Alan Kay
-"Any sufficiently advanced technology is indistinguishable from magic." - Arthur C. Clarke
-"Simplicity is the ultimate sophistication." - Leonardo da Vinci
-"The only thing worse than starting something and failing is not starting something." - Seth Godin
-"Make something people want." - Paul Graham
-"If you're not embarrassed by the first version of your product, you've launched too late." - Reid Hoffman
-"The critical ingredient is getting off your butt and doing something." - Nolan Bushnell
-"There's no shortage of remarkable ideas, what's missing is the will to execute them." - Seth Godin
-"In the long run, the sharpest weapon of all is a kind and gentle spirit." - Anne Frank
-"The entrepreneur always searches for change, responds to it, and exploits it as an opportunity." - Peter Drucker
-"Risk more than others think is safe. Dream more than others think is practical." - Howard Schultz
-"Don't be afraid to give up the good to go for the great." - John D. Rockefeller
-"Work like there is someone working 24 hours a day to take it all away from you." - Mark Cuban
+# Ancient philosophy
+"The unexamined life is not worth living." - Socrates | Plato, Apology · tr. Benjamin Jowett (1871)
+"He, O men, is the wisest, who, like Socrates, knows that his wisdom is in truth worth nothing." - Socrates | Plato, Apology · tr. Benjamin Jowett (1871)
+"The difficulty, my friends, is not to avoid death, but to avoid unrighteousness; for that runs faster than death." - Socrates | Plato, Apology · tr. Benjamin Jowett (1871)
+"It is a base thing for a man to wax old in careless self-neglect before he has lifted up his eyes and seen what manner of man he was made to be, in the full perfection of bodily strength and beauty." - Socrates | Xenophon, Memorabilia III.12 · tr. H. G. Dakyns (1897)
+"In whatsoever you desire to be deemed good, endeavour to be good." - Socrates | Xenophon, Memorabilia II.6 · tr. H. G. Dakyns (1897)
+"The worst part of the punishment is that he who refuses to rule is liable to be ruled by one who is worse than himself." - Plato | Plato, Republic, Book I · tr. Benjamin Jowett (1871)
+"The true creator is necessity, who is the mother of our invention." - Plato | Plato, Republic, Book II · tr. Benjamin Jowett (1871)
+"The beginning is the most important part of any work, especially in the case of a young and tender thing." - Plato | Plato, Republic, Book II · tr. Benjamin Jowett (1871)
+"Bodily exercise, when compulsory, does no harm to the body; but knowledge which is acquired under compulsion obtains no hold on the mind." - Plato | Plato, Republic, Book VII · tr. Benjamin Jowett (1871)
+"The tyrant never tastes of true freedom or friendship." - Plato | Plato, Republic, Book IX · tr. Benjamin Jowett (1871)
+"Conscious of their own ignorance, men admire those who talk grandly and above their comprehension." - Aristotle | Nicomachean Ethics, Book I · tr. D. P. Chase (1847)
+"As it is not one swallow or one fine day that makes a spring, so it is not one day or a short time that makes a man blessed and happy." - Aristotle | Nicomachean Ethics, Book I · tr. D. P. Chase (1847)
+"By doing just actions we come to be just; by doing the actions of self-mastery we come to be perfected in self-mastery; and by doing brave actions brave." - Aristotle | Nicomachean Ethics, Book II · tr. D. P. Chase (1847)
+"No one would choose to live without friends though he should have all the other good things in the world." - Aristotle | Nicomachean Ethics, Book VIII · tr. D. P. Chase (1847)
+"A desire for Friendship may arise quickly but not Friendship itself." - Aristotle | Nicomachean Ethics, Book VIII · tr. D. P. Chase (1847)
+"Learning without thought is labour lost; thought without learning is perilous." - Confucius | Analects II.15 · tr. James Legge (1861)
+"I am not concerned that I am not known, I seek to be worthy to be known." - Confucius | Analects IV.14 · tr. James Legge (1861)
+"When we see men of worth, we should think of equalling them; when we see men of a contrary character, we should turn inwards and examine ourselves." - Confucius | Analects IV.17 · tr. James Legge (1861)
+"He who requires much from himself and little from others, will keep himself from being the object of resentment." - Confucius | Analects XV.14 · tr. James Legge (1861)
+"What you do not want done to yourself, do not do to others." - Confucius | Analects XV.23 · tr. James Legge (1861)
+"Specious words confound virtue. Want of forbearance in small matters confounds great plans." - Confucius | Analects XV.26 · tr. James Legge (1861)
+"The journey of a thousand li commenced with a single step." - Lao Tzu | Tao Te Ching 64 · tr. James Legge (1891)
+"He who knows other men is discerning; he who knows himself is intelligent." - Lao Tzu | Tao Te Ching 33 · tr. James Legge (1891)
+"Sincere words are not fine; fine words are not sincere." - Lao Tzu | Tao Te Ching 81 · tr. James Legge (1891)
+"The sage does not accumulate (for himself). The more that he expends for others, the more does he possess of his own; the more that he gives to others, the more does he have himself." - Lao Tzu | Tao Te Ching 81 · tr. James Legge (1891)
+"He who lightly promises is sure to keep but little faith; he who is continually thinking things easy is sure to find them difficult." - Lao Tzu | Tao Te Ching 63 · tr. James Legge (1891)
+"It is better to leave a vessel unfilled, than to attempt to carry it when it is full." - Lao Tzu | Tao Te Ching 9 · tr. James Legge (1891)
+"All that we are is the result of what we have thought: it is founded on our thoughts, it is made up of our thoughts." - The Dhammapada | Dhammapada 1 · tr. F. Max Müller (1881)
+"Hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule." - The Dhammapada | Dhammapada 5 · tr. F. Max Müller (1881)
+"As a solid rock is not shaken by the wind, wise people falter not amidst blame and praise." - The Dhammapada | Dhammapada 81 · tr. F. Max Müller (1881)
+"If one man conquer in battle a thousand times thousand men, and if another conquer himself, he is the greatest of conquerors." - The Dhammapada | Dhammapada 103 · tr. F. Max Müller (1881)
+"Health is the greatest of gifts, contentedness the best riches." - The Dhammapada | Dhammapada 204 · tr. F. Max Müller (1881)
+"Let a man overcome anger by love, let him overcome evil by good; let him overcome the greedy by liberality, the liar by truth!" - The Dhammapada | Dhammapada 223 · tr. F. Max Müller (1881)
+"Choose the course which you adopt with deliberation; but when you have adopted it, then persevere in it with firmness." - Bias | Diogenes Laertius, Lives of the Philosophers I.5 · tr. C. D. Yonge (1853)
+"Time is the wisest of things, for it finds out everything." - Thales | Diogenes Laertius, Lives of the Philosophers I.1 · tr. C. D. Yonge (1853)
+"Power shows the man." - Pittacus | Diogenes Laertius, Lives of the Philosophers I.4 · tr. C. D. Yonge (1853)
 
-# ==========================================
-# BUSINESS & SUCCESS
-# ==========================================
-"The secret of getting ahead is getting started." - Mark Twain
-"Success usually comes to those who are too busy to be looking for it." - Henry David Thoreau
-"Opportunities don't happen. You create them." - Chris Grosser
-"Don't be afraid to give up the good to go for the great." - John D. Rockefeller
-"I find that the harder I work, the more luck I seem to have." - Thomas Jefferson
-"Success is not final, failure is not fatal: it is the courage to continue that counts." - Winston Churchill
-"The way to get started is to quit talking and begin doing." - Walt Disney
-"Don't be distracted by criticism. Remember, the only taste of success some people get is to take a bite out of you." - Zig Ziglar
-"It is better to fail in originality than to succeed in imitation." - Herman Melville
-"The road to success and the road to failure are almost exactly the same." - Colin R. Davis
-"All progress takes place outside the comfort zone." - Michael John Bobak
-"What seems to us as bitter trials are often blessings in disguise." - Oscar Wilde
-"The distance between insanity and genius is measured only by success." - Bruce Feirstein
-"If you really look closely, most overnight successes took a long time." - Steve Jobs
-"A person who never made a mistake never tried anything new." - Albert Einstein
-"Price is what you pay. Value is what you get." - Warren Buffett
-"Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1." - Warren Buffett
-"Someone's sitting in the shade today because someone planted a tree a long time ago." - Warren Buffett
-"In the business world, the rearview mirror is always clearer than the windshield." - Warren Buffett
-"The best investment you can make is in yourself." - Warren Buffett
+# Essayists
+"Reading maketh a full man; conference a ready man; and writing an exact man." - Francis Bacon | Essays, Of Studies · 1625
+"Some books are to be tasted, others to be swallowed, and some few to be chewed and digested." - Francis Bacon | Essays, Of Studies · 1625
+"A wise man will make more opportunities, than he finds." - Francis Bacon | Essays, Of Ceremonies, And Respects · 1625
+"Money is like muck, not good except it be spread." - Francis Bacon | Essays, Of Seditions And Troubles · 1625
+"The mould of a man's fortune is in his own hands." - Francis Bacon | Essays, Of Fortune · 1625
+"Prosperity doth best discover vice, but adversity doth best discover virtue." - Francis Bacon | Essays, Of Adversity · 1625
+"Measure not dispatch, by the times of sitting, but by the advancement of the business." - Francis Bacon | Essays, Of Dispatch · 1625
+"It is a strange desire, to seek power and to lose liberty." - Francis Bacon | Essays, Of Great Place · 1625
+"Everyone blames his memory, no one blames his judgment." - La Rochefoucauld | Maxims 89 · tr. J. W. Willis Bund and J. Hain Friswell (1871)
+"We promise according to our hopes; we perform according to our fears." - La Rochefoucauld | Maxims 38 · tr. J. W. Willis Bund and J. Hain Friswell (1871)
+"Few things are impossible in themselves; application to make them succeed fails us more often than the means." - La Rochefoucauld | Maxims 243 · tr. J. W. Willis Bund and J. Hain Friswell (1871)
+"Sovereign ability consists in knowing the value of things." - La Rochefoucauld | Maxims 244 · tr. J. W. Willis Bund and J. Hain Friswell (1871)
+"The world oftener rewards the appearance of merit than merit itself." - La Rochefoucauld | Maxims 166 · tr. J. W. Willis Bund and J. Hain Friswell (1871)
+"It is not enough to have great qualities, we should also have the management of them." - La Rochefoucauld | Maxims 159 · tr. J. W. Willis Bund and J. Hain Friswell (1871)
+"We may seem great in a post beneath our capacity, but we oftener seem little in a post above it." - La Rochefoucauld | Maxims 419 · tr. J. W. Willis Bund and J. Hain Friswell (1871)
+"We should gain more by letting the world see what we are than by trying to seem what we are not." - La Rochefoucauld | Maxims 457 · tr. J. W. Willis Bund and J. Hain Friswell (1871)
+"People are generally better persuaded by the reasons which they have themselves discovered than by those which have come into the mind of others." - Blaise Pascal | Pensées 10 · tr. W. F. Trotter (1910)
+"All the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber." - Blaise Pascal | Pensées 139 · tr. W. F. Trotter (1910)
+"We never live, but we hope to live; and, as we are always preparing to be happy, it is inevitable we should never be so." - Blaise Pascal | Pensées 172 · tr. W. F. Trotter (1910)
+"The heart has its reasons, which reason does not know." - Blaise Pascal | Pensées 277 · tr. W. F. Trotter (1910)
+"The best managers are those who can worst give account how they are so; while the greatest talkers, for the most part, do nothing to purpose." - Montaigne | Essays, That We Taste Nothing Pure · tr. Charles Cotton (1685)
+"I care not so much what I am in the opinions of others, as what I am in my own; I would be rich of myself, and not by borrowing." - Montaigne | Essays, Of Glory · tr. Charles Cotton (1685)
+"The conduct of our lives is the true mirror of our doctrine." - Montaigne | Essays, Of the Education of Children · tr. Charles Cotton (1685)
+"Knowledge is not so absolutely necessary as judgment; the last may make shift without the other, but the other never without this." - Montaigne | Essays, Of Pedantry · tr. Charles Cotton (1685)
+"The greatest thing in the world is for a man to know that he is his own." - Montaigne | Essays, Of Solitude · tr. Charles Cotton (1685)
+"Riches, one may say, are like sea-water; the more you drink the thirstier you become; and the same is true of fame." - Arthur Schopenhauer | The Wisdom of Life, ch. 3 · tr. T. Bailey Saunders (1890)
+"The greatest of follies is to sacrifice health for any other kind of happiness, whatever it may be, for gain, advancement, learning or fame." - Arthur Schopenhauer | The Wisdom of Life, ch. 2 · tr. T. Bailey Saunders (1890)
+"Beware of all enterprises that require new clothes, and not rather a new wearer of clothes." - Henry David Thoreau | Walden, ch. 1 · 1854
+"The cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in the long run." - Henry David Thoreau | Walden, ch. 1 · 1854
+"A man is rich in proportion to the number of things which he can afford to let alone." - Henry David Thoreau | Walden, ch. 2 · 1854
+"Our life is frittered away by detail." - Henry David Thoreau | Walden, ch. 2 · 1854
+"If one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours." - Henry David Thoreau | Walden, ch. 18 · 1854
+"If a man does not keep pace with his companions, perhaps it is because he hears a different drummer." - Henry David Thoreau | Walden, ch. 18 · 1854
+"Under a government which imprisons any unjustly, the true place for a just man is also a prison." - Henry David Thoreau | Civil Disobedience · 1849
+"He is no whole man until he knows how to earn a blameless livelihood." - Ralph Waldo Emerson | Wealth · 1860
+"Every man is a consumer, and ought to be a producer." - Ralph Waldo Emerson | Wealth · 1860
+"Do your work, respecting the excellence of the work, and not its acceptableness." - Ralph Waldo Emerson | Wealth · 1860
+"If a man own land, the land owns him." - Ralph Waldo Emerson | Wealth · 1860
+"The first wealth is health. Sickness is poor-spirited, and cannot serve any one." - Ralph Waldo Emerson | Power · 1860
+"Our chief want in life, is, somebody who shall make us do what we can." - Ralph Waldo Emerson | Considerations by the Way · 1860
+"Trust thyself: every heart vibrates to that iron string." - Ralph Waldo Emerson | Self-Reliance · 1841
+"Whoso would be a man, must be a nonconformist." - Ralph Waldo Emerson | Self-Reliance · 1841
+"The voyage of the best ship is a zigzag line of a hundred tacks." - Ralph Waldo Emerson | Self-Reliance · 1841
+"An institution is the lengthened shadow of one man." - Ralph Waldo Emerson | Self-Reliance · 1841
+"Nothing great was ever achieved without enthusiasm." - Ralph Waldo Emerson | Circles · 1841
+"The reward of a thing well done, is to have done it." - Ralph Waldo Emerson | New England Reformers · 1844
 
-# ==========================================
-# HEALTH & LIFESTYLE
-# ==========================================
-"Take care of your body. It's the only place you have to live." - Jim Rohn
-"The greatest wealth is health." - Virgil
-"A healthy outside starts from the inside." - Robert Urich
-"Health is not valued till sickness comes." - Thomas Fuller
-"To keep the body in good health is a duty, otherwise we shall not be able to keep our mind strong and clear." - Buddha
-"Let food be thy medicine and medicine be thy food." - Hippocrates
-"Walking is man's best medicine." - Hippocrates
-"Those who think they have no time for exercise will sooner or later have to find time for illness." - Edward Stanley
-"Physical fitness is the first requisite of happiness." - Joseph Pilates
-"Movement is a medicine for creating change in a person's physical, emotional, and mental states." - Carol Welch
-"Sleep is the best meditation." - Dalai Lama
-"A good laugh and a long sleep are the best cures in the doctor's book." - Irish Proverb
-"Early to bed and early to rise makes a man healthy, wealthy, and wise." - Benjamin Franklin
-"The mind and body are not separate. What affects one, affects the other." - Anonymous
-"He who has health has hope, and he who has hope has everything." - Arabian Proverb
-"Your body hears everything your mind says." - Naomi Judd
-"Rest when you're weary. Refresh and renew yourself, your body, your mind, your spirit." - Ralph Marston
-"The first wealth is health." - Ralph Waldo Emerson
-"Time and health are two precious assets that we don't recognize until they have been depleted." - Denis Waitley
-"Happiness is the highest form of health." - Dalai Lama
+# Business classics
+"Dost thou love life? then do not squander time, for that is the stuff life is made of." - Benjamin Franklin | The Way to Wealth · 1758
+"Sloth, like rust, consumes faster than labour wears, while the used key is always bright." - Benjamin Franklin | The Way to Wealth · 1758
+"Lost time is never found again; and what we call time enough, always proves little enough." - Benjamin Franklin | The Way to Wealth · 1758
+"Drive thy business, let not that drive thee; and early to bed, and early to rise, makes a man healthy, wealthy, and wise." - Benjamin Franklin | The Way to Wealth · 1758
+"Employ thy time well, if thou meanest to gain leisure; and, since thou art not sure of a minute, throw not away an hour." - Benjamin Franklin | The Way to Wealth · 1758
+"If you would be wealthy, think of saving, as well as of getting." - Benjamin Franklin | The Way to Wealth · 1758
+"If you would know the value of money, go and try to borrow some; for he that goes a borrowing, goes a sorrowing." - Benjamin Franklin | The Way to Wealth · 1758
+"It is easier to suppress the first desire, than to satisfy all that follow it." - Benjamin Franklin | The Way to Wealth · 1758
+"Experience keeps a dear school, but fools will learn in no other." - Benjamin Franklin | The Way to Wealth · 1758
+"So convenient a thing it is to be a reasonable creature, since it enables one to find or make a reason for everything one has a mind to do." - Benjamin Franklin | Autobiography · 1791
+"In order to secure my credit and character as a tradesman, I took care not only to be in reality industrious and frugal, but to avoid all appearances to the contrary." - Benjamin Franklin | Autobiography · 1791
+"Lose no time; be always employ'd in something useful; cut off all unnecessary actions." - Benjamin Franklin | Autobiography · 1791
+"Human felicity is produc'd not so much by great pieces of good fortune that seldom happen, as by little advantages that occur every day." - Benjamin Franklin | Autobiography · 1791
+"It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest." - Adam Smith | The Wealth of Nations, Book I, ch. 2 · 1776
+"Nobody ever saw a dog make a fair and deliberate exchange of one bone for another with another dog." - Adam Smith | The Wealth of Nations, Book I, ch. 2 · 1776
+"People of the same trade seldom meet together, even for merriment and diversion, but the conversation ends in a conspiracy against the public, or in some contrivance to raise prices." - Adam Smith | The Wealth of Nations, Book I, ch. 10 · 1776
+"Capitals are increased by parsimony, and diminished by prodigality and misconduct." - Adam Smith | The Wealth of Nations, Book II, ch. 3 · 1776
+"I have never known much good done by those who affected to trade for the public good." - Adam Smith | The Wealth of Nations, Book IV, ch. 2 · 1776
+"Consumption is the sole end and purpose of all production." - Adam Smith | The Wealth of Nations, Book IV, ch. 8 · 1776
+"The surest foundation of a manufacturing concern is quality. After that, and a long way after, comes cost." - Andrew Carnegie | Autobiography, ch. 9 · 1920
+"I have adhered to the rule never to purchase what I did not pay for, and never to sell what I did not own." - Andrew Carnegie | Autobiography, ch. 10 · 1920
+"I determined that the proper policy was ‘to put all good eggs in one basket and then watch that basket.’" - Andrew Carnegie | Autobiography, ch. 12 · 1920
+"There is one imperative rule for men in business--no secrets from partners." - Andrew Carnegie | Autobiography, ch. 13 · 1920
+"There is no way of making a business successful that can vie with the policy of promoting those who render exceptional service." - Andrew Carnegie | Autobiography, ch. 14 · 1920
+"Failure is only the opportunity more intelligently to begin again. There is no disgrace in honest failure; there is disgrace in fearing to fail." - Henry Ford | My Life and Work, Introduction · 1922
+"Being greedy for money is the surest way not to get it." - Henry Ford | My Life and Work, Introduction · 1922
+"The end of money is not ease but the opportunity to perform more service." - Henry Ford | My Life and Work, Introduction · 1922
+"If ever I wanted to kill opposition by unfair means I would endow the opposition with experts. They would have so much good advice that I could be sure they would do little work." - Henry Ford | My Life and Work, ch. 1 · 1922
+"If to petrify is success all one has to do is to humour the lazy side of the mind but if to grow is success, then one must wake up anew every morning and keep awake all day." - Henry Ford | My Life and Work, ch. 2 · 1922
+"Life, as I see it, is not a location, but a journey." - Henry Ford | My Life and Work, ch. 2 · 1922
+"No one ever considers himself expert if he really knows his job." - Henry Ford | My Life and Work, ch. 5 · 1922
+"Everything can always be done better than it is being done." - Henry Ford | My Life and Work, ch. 6 · 1922
+"It was a friendship founded on business, which Mr. Flagler used to say was a good deal better than a business founded on friendship, and my experience leads me to agree with him." - John D. Rockefeller | Random Reminiscences of Men and Events, ch. 1 · 1909
+"When a man's affairs are not going well, he hates to study the books and face the truth." - John D. Rockefeller | Random Reminiscences of Men and Events, ch. 3 · 1909
+"It is not merely capital and ‘plants’ and the strictly material things which make up a business, but the character of the men behind these things, their personalities, and their abilities." - John D. Rockefeller | Random Reminiscences of Men and Events, ch. 4 · 1909
+"Don't waste your effort on a thing which ends in a petty triumph unless you are satisfied with a life of petty success." - John D. Rockefeller | Random Reminiscences of Men and Events, ch. 5 · 1909
+"Study diligently your capital requirements, and fortify yourself fully to cover possible set-backs, because you can absolutely count on meeting set-backs." - John D. Rockefeller | Random Reminiscences of Men and Events, ch. 5 · 1909
+"The man who starts out simply with the idea of getting rich won't succeed; you must have a larger ambition." - John D. Rockefeller | Random Reminiscences of Men and Events, ch. 5 · 1909
+"True economy consists in always making the income exceed the out-go." - P. T. Barnum | The Art of Money Getting · 1880
+"Money is in some respects like fire; it is a very excellent servant but a terrible master." - P. T. Barnum | The Art of Money Getting · 1880
+"Politeness and civility are the best capital ever invested in business." - P. T. Barnum | The Art of Money Getting · 1880
+"Men who drive sharp bargains with their customers, acting as if they never expected to see them again, will not be mistaken. They will never see them again as customers." - P. T. Barnum | The Art of Money Getting · 1880
+"It is not the calling that degrades the man, but the man that degrades the calling." - Samuel Smiles | Self-Help, ch. 9 · 1859
+"The path of success in business is usually the path of common sense." - Samuel Smiles | Self-Help, ch. 9 · 1859
+"What is done in business must be well done; for it is better to accomplish perfectly a small amount of work, than to half-do ten times as much." - Samuel Smiles | Self-Help, ch. 9 · 1859
+"The shortest way to do many things is to do only one thing at once." - Richard Cecil | Self-Help, ch. 9 · 1859
+"To have a daily appointed task of even common drudgery to do makes the rest of life feel all the sweeter." - Samuel Smiles | Self-Help, ch. 9 · 1859
+"How a man uses money—makes it, saves it, and spends it—is perhaps one of the best tests of practical wisdom." - Samuel Smiles | Self-Help, ch. 10 · 1859
 
-# ==========================================
-# PHILOSOPHY & WISDOM
-# ==========================================
-"The only true wisdom is in knowing you know nothing." - Socrates
-"The unexamined life is not worth living." - Socrates
-"To find yourself, think for yourself." - Socrates
-"It is a shame for a man to grow old without seeing the beauty and strength of which his body is capable." - Socrates
-"Strong minds discuss ideas, average minds discuss events, weak minds discuss people." - Socrates
-"I cannot teach anybody anything. I can only make them think." - Socrates
-"There is only one good, knowledge, and one evil, ignorance." - Socrates
-"Education is the kindling of a flame, not the filling of a vessel." - Socrates
-"Wonder is the beginning of wisdom." - Socrates
-"He who is not contented with what he has, would not be contented with what he would like to have." - Socrates
-"Be kind, for everyone you meet is fighting a hard battle." - Plato
-"We can easily forgive a child who is afraid of the dark; the real tragedy of life is when men are afraid of the light." - Plato
-"The measure of a man is what he does with power." - Plato
-"No man is free who is not master of himself." - Epictetus
-"Knowing yourself is the beginning of all wisdom." - Aristotle
-"We are what we repeatedly do. Excellence, then, is not an act, but a habit." - Aristotle
-"It is the mark of an educated mind to be able to entertain a thought without accepting it." - Aristotle
-"Happiness depends upon ourselves." - Aristotle
-"The roots of education are bitter, but the fruit is sweet." - Aristotle
-"He who cannot be a good follower cannot be a good leader." - Aristotle
-"In the middle of difficulty lies opportunity." - Albert Einstein
-"Life is really simple, but we insist on making it complicated." - Confucius
-"It does not matter how slowly you go as long as you do not stop." - Confucius
-"The journey of a thousand miles begins with one step." - Lao Tzu
-"Nature does not hurry, yet everything is accomplished." - Lao Tzu
-"When I let go of what I am, I become what I might be." - Lao Tzu
-"Silence is a source of great strength." - Lao Tzu
-"The wise man does not lay up his own treasures. The more he gives to others, the more he has for his own." - Lao Tzu
-"A journey of a thousand miles begins with a single step." - Lao Tzu
-"He who knows others is wise. He who knows himself is enlightened." - Lao Tzu
-"The best time to plant a tree was 20 years ago. The second best time is now." - Chinese Proverb
-"Fall seven times, stand up eight." - Japanese Proverb
-"A smooth sea never made a skilled sailor." - Franklin D. Roosevelt
-"The mind is everything. What you think you become." - Buddha
-"Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment." - Buddha
-"Three things cannot be long hidden: the sun, the moon, and the truth." - Buddha
-"What we think, we become." - Buddha
-
-# ==========================================
-# MOTIVATION & MINDSET
-# ==========================================
-"Whether you think you can or you think you can't, you're right." - Henry Ford
-"The only impossible journey is the one you never begin." - Tony Robbins
-"Believe you can and you're halfway there." - Theodore Roosevelt
-"The only limit to our realization of tomorrow is our doubts of today." - Franklin D. Roosevelt
-"You miss 100% of the shots you don't take." - Wayne Gretzky
-"Everything you've ever wanted is on the other side of fear." - George Addair
-"Hardships often prepare ordinary people for an extraordinary destiny." - C.S. Lewis
-"The future belongs to those who believe in the beauty of their dreams." - Eleanor Roosevelt
-"It always seems impossible until it's done." - Nelson Mandela
-"What lies behind us and what lies before us are tiny matters compared to what lies within us." - Ralph Waldo Emerson
-"Do what you can, with what you have, where you are." - Theodore Roosevelt
-"If you want to lift yourself up, lift up someone else." - Booker T. Washington
-"The only person you are destined to become is the person you decide to be." - Ralph Waldo Emerson
-"Go confidently in the direction of your dreams. Live the life you have imagined." - Henry David Thoreau
-"Act as if what you do makes a difference. It does." - William James
-"Quality is not an act, it is a habit." - Aristotle
-"The pessimist sees difficulty in every opportunity. The optimist sees opportunity in every difficulty." - Winston Churchill
-"You must be the change you wish to see in the world." - Mahatma Gandhi
-"Live as if you were to die tomorrow. Learn as if you were to live forever." - Mahatma Gandhi
-"First they ignore you, then they laugh at you, then they fight you, then you win." - Mahatma Gandhi
+# Modern business
+"Time is the friend of the wonderful business, the enemy of the mediocre." - Warren Buffett | Berkshire Hathaway letter to shareholders · 1989
+"It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price." - Warren Buffett | Berkshire Hathaway letter to shareholders · 1989
+"We've never succeeded in making a good deal with a bad person." - Warren Buffett | Berkshire Hathaway letter to shareholders · 1989
+"When a management with a reputation for brilliance tackles a business with a reputation for poor fundamental economics, it is the reputation of the business that remains intact." - Warren Buffett | Berkshire Hathaway letter to shareholders · 1980
+"We simply attempt to be fearful when others are greedy and to be greedy only when others are fearful." - Warren Buffett | Berkshire Hathaway letter to shareholders · 1986
+"When we own portions of outstanding businesses with outstanding managements, our favorite holding period is forever." - Warren Buffett | Berkshire Hathaway letter to shareholders · 1988
+"Should you find yourself in a chronically-leaking boat, energy devoted to changing vessels is likely to be more productive than energy devoted to patching leaks." - Warren Buffett | Berkshire Hathaway letter to shareholders · 1985
+"Inactivity strikes us as intelligent behavior." - Warren Buffett | Berkshire Hathaway letter to shareholders · 1996
+"I would rather be certain of a good result than hopeful of a great one." - Warren Buffett | Berkshire Hathaway letter to shareholders · 1996
+"It's only when the tide goes out that you learn who's been swimming naked." - Warren Buffett | Berkshire Hathaway letter to shareholders · 1992
+"In candy, as in stocks, price and value can differ; price is what you give, value is what you get." - Warren Buffett | Berkshire Hathaway letter to shareholders · 1983
+"In the business world, unfortunately, the rear-view mirror is always clearer than the windshield." - Warren Buffett | Berkshire Hathaway letter to shareholders · 1991
+"Stay hungry. Stay foolish." - Steve Jobs | Stanford commencement address · 2005
+"Your time is limited, so don’t waste it living someone else’s life." - Steve Jobs | Stanford commencement address · 2005
+"The only way to do great work is to love what you do. If you haven’t found it yet, keep looking. Don’t settle." - Steve Jobs | Stanford commencement address · 2005
+"You can’t connect the dots looking forward; you can only connect them looking backwards." - Steve Jobs | Stanford commencement address · 2005
+"The heaviness of being successful was replaced by the lightness of being a beginner again, less sure about everything." - Steve Jobs | Stanford commencement address · 2005
+"Remembering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose." - Steve Jobs | Stanford commencement address · 2005
+"Don’t let the noise of others’ opinions drown out your own inner voice." - Steve Jobs | Stanford commencement address · 2005
+"The way to get startup ideas is not to try to think of startup ideas. It's to look for problems, preferably problems you have yourself." - Paul Graham | How to Get Startup Ideas · 2012
+"Live in the future, then build what's missing." - Paul Graham | How to Get Startup Ideas · 2012
+"The most impressive people I know are all terrible procrastinators." - Paul Graham | Good and Bad Procrastination · 2005
+"To do something well you have to like it." - Paul Graham | How to Do What You Love · 2006
+"Your curiosity never lies, and it knows more than you do about what's worth paying attention to." - Paul Graham | How to Do Great Work · 2023
+"The best questions grow in the answering." - Paul Graham | How to Do Great Work · 2023
+"In technology, the low end always eats the high end." - Paul Graham | How to Start a Startup · 2005
+"You have to make something people want, and you prosper only to the extent you do." - Paul Graham | Before the Startup · 2014

@@ -31,7 +31,11 @@ pub fn parse(line: &str) -> Quote {
         Some((t, a)) if !a.contains('"') => (t, Some(a.trim().to_string())),
         _ => (body, None),
     };
-    let text = text.trim().trim_matches(|c| c == '"' || c == '“' || c == '”').trim().to_string();
+    // Strip one pair of outer quotes only, so a quote that ends in a quotation keeps it.
+    let t = text.trim();
+    let t = t.strip_prefix('"').or_else(|| t.strip_prefix('“')).unwrap_or(t);
+    let t = t.strip_suffix('"').or_else(|| t.strip_suffix('”')).unwrap_or(t);
+    let text = t.trim().to_string();
     Quote { text, author, source }
 }
 
@@ -67,6 +71,20 @@ mod tests {
         let qs = load("quotes.txt").unwrap();
         assert!(qs.len() > 100);
         assert!(qs.iter().all(|q| !q.text.is_empty()));
-        assert!(qs.iter().filter(|q| q.author.is_some()).count() > qs.len() * 9 / 10);
+        // Every quote is sourced (tools/quotes_check.py verifies the wording).
+        for q in &qs {
+            let a = q.author.as_deref().unwrap_or_else(|| panic!("no author: {}", q.text));
+            let s = q.source.as_deref().unwrap_or_else(|| panic!("no source: {}", q.text));
+            assert!(!a.is_empty() && !s.is_empty() && !a.contains('"') && !a.contains(" | "), "{:?}", q);
+            assert!(!q.text.starts_with('"') && !q.text.ends_with('"'), "{:?}", q.text);
+        }
+    }
+
+    #[test]
+    fn inner_quotation_at_the_end_survives() {
+        let q = parse(r#""He said, ‘Know thyself.’" - Someone | Work"#);
+        assert_eq!(q.text, "He said, ‘Know thyself.’");
+        let q = parse(r#""They call it “virtue”" - Someone"#);
+        assert_eq!(q.text, "They call it “virtue”");
     }
 }

@@ -1,0 +1,221 @@
+# Where every quote in quotes.txt comes from. tools/quotes_check.py downloads
+# these texts and checks that each quote appears in its source word for word.
+#
+#   authors  names a quote may be attributed to from this text ("*" for any,
+#            e.g. Diogenes Laertius reporting what others said)
+#   cite     a quote's " | Source" must start with one of these
+#   urls     plain text (Project Gutenberg) or HTML pages; several are joined
+#
+# Translations are the public-domain ones, so the wording on the page is
+# exactly what the translator wrote.
+
+# ---- Philosophy ----
+
+[[source]]
+authors = ["Marcus Aurelius"]
+cite = ["Meditations"]
+note = "tr. George Long (1862)"
+urls = ["https://www.gutenberg.org/cache/epub/15877/pg15877.txt"]
+
+[[source]]
+authors = ["Seneca"]
+cite = ["Moral Letters to Lucilius"]
+note = "tr. Richard M. Gummere (1917–25), Loeb"
+wikisource = "Moral letters to Lucilius/Letter {n}"
+pages = 124
+
+[[source]]
+authors = ["Seneca"]
+cite = ["On the Shortness of Life", "On the Happy Life", "On Tranquillity of Mind", "On Providence", "On Anger", "On the Firmness of the Wise Man", "On Leisure", "Of Consolation", "On Clemency"]
+note = "tr. Aubrey Stewart (1889)"
+urls = ["https://www.gutenberg.org/cache/epub/64576/pg64576.txt"]
+
+[[source]]
+authors = ["Seneca"]
+cite = ["On Benefits"]
+note = "tr. Aubrey Stewart (1887)"
+urls = ["https://www.gutenberg.org/cache/epub/3794/pg3794.txt"]
+
+[[source]]
+authors = ["Epictetus"]
+cite = ["Enchiridion", "Discourses"]
+note = "tr. George Long (1877)"
+urls = ["https://www.gutenberg.org/cache/epub/10661/pg10661.txt"]
+
+[[source]]
+authors = ["Socrates", "Plato"]
+cite = ["Plato, Apology"]
+note = "tr. Benjamin Jowett (1871)"
+urls = ["https://www.gutenberg.org/cache/epub/1656/pg1656.txt"]
+
+[[source]]
+authors = ["Socrates", "Plato"]
+cite = ["Plato, Republic"]
+note = "tr. Benjamin Jowett (1871)"
+urls = ["https://www.gutenberg.org/cache/epub/1497/pg1497.txt"]
+
+[[source]]
+authors = ["Socrates", "Xenophon"]
+cite = ["Xenophon, Memorabilia"]
+note = "tr. H. G. Dakyns (1897)"
+urls = ["https://www.gutenberg.org/cache/epub/1177/pg1177.txt"]
+
+[[source]]
+authors = ["*"]
+cite = ["Diogenes Laertius, Lives of the Philosophers"]
+note = "tr. C. D. Yonge (1853)"
+urls = ["https://www.gutenberg.org/cache/epub/57342/pg57342.txt"]
+
+[[source]]
+authors = ["Aristotle"]
+cite = ["Nicomachean Ethics"]
+note = "tr. D. P. Chase (1847)"
+urls = ["https://www.gutenberg.org/cache/epub/8438/pg8438.txt"]
+
+[[source]]
+authors = ["Lao Tzu"]
+cite = ["Tao Te Ching"]
+note = "tr. James Legge (1891)"
+urls = ["https://www.gutenberg.org/cache/epub/216/pg216.txt"]
+
+[[source]]
+authors = ["Confucius"]
+cite = ["Analects"]
+note = "tr. James Legge (1861)"
+urls = ["https://www.gutenberg.org/cache/epub/3330/pg3330.txt"]
+
+[[source]]
+authors = ["The Dhammapada"]
+cite = ["Dhammapada"]
+note = "tr. F. Max Müller (1881)"
+urls = ["https://www.gutenberg.org/cache/epub/2017/pg2017.txt"]
+
+[[source]]
+authors = ["La Rochefoucauld"]
+cite = ["Maxims"]
+note = "tr. J. W. Willis Bund and J. Hain Friswell (1871)"
+urls = ["https://www.gutenberg.org/cache/epub/9105/pg9105.txt"]
+
+[[source]]
+authors = ["Francis Bacon"]
+cite = ["Essays"]
+note = "1625"
+urls = ["https://www.gutenberg.org/cache/epub/575/pg575.txt"]
+
+[[source]]
+authors = ["Montaigne"]
+cite = ["Essays"]
+note = "tr. Charles Cotton (1685); cited by chapter title"
+urls = ["https://www.gutenberg.org/cache/epub/3600/pg3600.txt"]
+
+[[source]]
+authors = ["Blaise Pascal"]
+cite = ["Pensées"]
+note = "tr. W. F. Trotter (1910)"
+urls = ["https://www.gutenberg.org/cache/epub/18269/pg18269.txt"]
+
+[[source]]
+authors = ["Arthur Schopenhauer"]
+cite = ["The Wisdom of Life"]
+note = "tr. T. Bailey Saunders (1890)"
+urls = ["https://www.gutenberg.org/cache/epub/10741/pg10741.txt"]
+
+[[source]]
+authors = ["Henry David Thoreau"]
+cite = ["Walden", "Civil Disobedience"]
+note = "1854, 1849"
+urls = ["https://www.gutenberg.org/cache/epub/205/pg205.txt"]
+
+[[source]]
+authors = ["Ralph Waldo Emerson"]
+cite = ["Self-Reliance", "Compensation", "Spiritual Laws", "Love", "Friendship", "Prudence", "Heroism", "The Over-Soul", "Circles", "Intellect", "Art", "History", "The Poet", "Experience", "Character", "Manners", "Gifts", "Nature", "Politics", "Nominalist and Realist", "New England Reformers", "Fate", "Power", "Wealth", "Culture", "Behavior", "Worship", "Considerations by the Way", "Beauty", "Illusions"]
+note = "Essays (1841, 1844), The Conduct of Life (1860)"
+urls = [
+  "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+  "https://www.gutenberg.org/cache/epub/2945/pg2945.txt",
+  "https://www.gutenberg.org/cache/epub/39827/pg39827.txt",
+]
+
+# ---- Business ----
+
+[[source]]
+authors = ["Benjamin Franklin"]
+cite = ["The Way to Wealth", "Autobiography"]
+note = "1758; 1791"
+urls = [
+  "https://www.gutenberg.org/cache/epub/43855/pg43855.txt",
+  "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+]
+
+[[source]]
+authors = ["Adam Smith"]
+cite = ["The Wealth of Nations"]
+note = "1776"
+urls = ["https://www.gutenberg.org/cache/epub/3300/pg3300.txt"]
+
+[[source]]
+authors = ["Andrew Carnegie"]
+cite = ["Autobiography"]
+note = "1920"
+urls = ["https://www.gutenberg.org/cache/epub/17976/pg17976.txt"]
+
+[[source]]
+authors = ["Henry Ford"]
+cite = ["My Life and Work"]
+note = "with Samuel Crowther, 1922"
+urls = ["https://www.gutenberg.org/cache/epub/7213/pg7213.txt"]
+
+[[source]]
+authors = ["John D. Rockefeller"]
+cite = ["Random Reminiscences of Men and Events"]
+note = "1909"
+urls = ["https://www.gutenberg.org/cache/epub/17090/pg17090.txt"]
+
+[[source]]
+authors = ["P. T. Barnum"]
+cite = ["The Art of Money Getting"]
+note = "1880"
+urls = ["https://www.gutenberg.org/cache/epub/8581/pg8581.txt"]
+
+[[source]]
+authors = ["Samuel Smiles", "Richard Cecil"]
+cite = ["Self-Help"]
+note = "1859"
+urls = ["https://www.gutenberg.org/cache/epub/935/pg935.txt"]
+
+# ---- Modern business (short excerpts from the authors' own published pages) ----
+
+[[source]]
+authors = ["Warren Buffett"]
+cite = ["Berkshire Hathaway letter to shareholders"]
+note = "Berkshire Hathaway's HTML letters, 1977–1997"
+urls = [
+  "https://www.berkshirehathaway.com/letters/1980.html",
+  "https://www.berkshirehathaway.com/letters/1983.html",
+  "https://www.berkshirehathaway.com/letters/1985.html",
+  "https://www.berkshirehathaway.com/letters/1986.html",
+  "https://www.berkshirehathaway.com/letters/1988.html",
+  "https://www.berkshirehathaway.com/letters/1989.html",
+  "https://www.berkshirehathaway.com/letters/1991.html",
+  "https://www.berkshirehathaway.com/letters/1992.html",
+  "https://www.berkshirehathaway.com/letters/1996.html",
+]
+
+[[source]]
+authors = ["Steve Jobs"]
+cite = ["Stanford commencement address"]
+note = "Steve Jobs Archive, Make Something Wonderful (Stanford's own page blocks scripts)"
+urls = ["https://book.stevejobsarchive.com/"]
+
+[[source]]
+authors = ["Paul Graham"]
+cite = ["How to Get Startup Ideas", "Good and Bad Procrastination", "How to Do What You Love", "How to Do Great Work", "How to Start a Startup", "Before the Startup"]
+note = "paulgraham.com"
+urls = [
+  "https://paulgraham.com/startupideas.html",
+  "https://paulgraham.com/procrastination.html",
+  "https://paulgraham.com/love.html",
+  "https://paulgraham.com/greatwork.html",
+  "https://paulgraham.com/start.html",
+  "https://paulgraham.com/before.html",
+]

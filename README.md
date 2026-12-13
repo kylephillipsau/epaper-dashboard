@@ -70,6 +70,12 @@ See `config.example.toml`:
 | `[quotes]` | `file` | One per line: `"Quote text" - Author`, optionally ` \| Source`. |
 | `[output]` | `png`, `width`, `height`, `apply_to_sway`, `top_inset` | All optional. |
 
+Every quote is checked word for word against its source: public-domain translations
+for the classics, and the authors' own letters, speeches and essays for modern ones.
+`python3 tools/quotes_check.py` downloads the sources listed in `tools/quote_sources.toml`
+(cached in `~/.cache/epaper-dashboard/sources`) and fails on any quote that doesn't
+match. Run it after editing `quotes.txt`.
+
 Weather icons are 24×24 pixel art in `src/icons.txt`, built from the parts in
 `tools/icons.py`. `tools/art_candidates.py` searches the museum's API for new prints.
 

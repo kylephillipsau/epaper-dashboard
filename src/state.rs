@@ -5,6 +5,7 @@
 use anyhow::Result;
 use chrono::NaiveDate;
 use rand::seq::SliceRandom;
+use rand::Rng;
 use serde::{Deserialize, Serialize};
 use std::fs;
 use std::path::Path;
@@ -20,6 +21,9 @@ pub struct State {
     pub art: Option<u64>,
     pub quote_bag: Vec<String>,
     pub art_bag: Vec<u64>,
+    /// The lists as they were at the last draw, to spot additions.
+    pub quotes_known: Vec<String>,
+    pub arts_known: Vec<u64>,
     pub shown: Shown,
 }
 
@@ -43,10 +47,10 @@ impl State {
     pub fn choose(&mut self, today: NaiveDate, quotes: &[String], arts: &[u64]) {
         let new_day = self.day != Some(today);
         if new_day || !self.quote.as_ref().is_some_and(|q| quotes.contains(q)) {
-            self.quote = draw(&mut self.quote_bag, quotes, self.quote.as_ref());
+            self.quote = draw(&mut self.quote_bag, &mut self.quotes_known, quotes, self.quote.as_ref());
         }
         if new_day || !self.art.is_some_and(|a| arts.contains(&a)) {
-            self.art = draw(&mut self.art_bag, arts, self.art.as_ref());
+            self.art = draw(&mut self.art_bag, &mut self.arts_known, arts, self.art.as_ref());
         }
         self.day = Some(today);
     }
@@ -58,13 +62,25 @@ impl State {
 }
 
 /// Take the next item from the bag, refilling it with a fresh shuffle of `all`
-/// when empty. Items no longer in `all` are dropped; the item just shown is kept
-/// off the top of a fresh bag so a refill never repeats it straight away.
-fn draw<T: Clone + PartialEq>(bag: &mut Vec<T>, all: &[T], current: Option<&T>) -> Option<T> {
+/// when empty. Items no longer in `all` are dropped, and items added to `all`
+/// since the last draw are shuffled into the current bag, so an edited list takes
+/// effect straight away. The item just shown is kept off the top of a fresh bag so
+/// a refill never repeats it straight away.
+fn draw<T: Clone + PartialEq>(bag: &mut Vec<T>, known: &mut Vec<T>, all: &[T], current: Option<&T>) -> Option<T> {
+    let mut rng = rand::thread_rng();
     bag.retain(|x| all.contains(x));
+    if !bag.is_empty() {
+        for x in all {
+            if !known.contains(x) && !bag.contains(x) && current != Some(x) {
+                let at = rng.gen_range(0..=bag.len());
+                bag.insert(at, x.clone());
+            }
+        }
+    }
+    *known = all.to_vec();
     if bag.is_empty() {
         *bag = all.to_vec();
-        bag.shuffle(&mut rand::thread_rng());
+        bag.shuffle(&mut rng);
         if bag.len() > 1 && bag.last() == current {
             let n = bag.len();
             bag.swap(0, n - 1);
@@ -113,5 +129,28 @@ mod tests {
         let left: Vec<u64> = [1, 2].into_iter().filter(|a| *a != gone).collect();
         s.choose(d(1), &["a".to_string(), "b".into()], &left);
         assert_eq!(s.art, Some(left[0]));
+    }
+
+    #[test]
+    fn added_items_join_the_current_bag() {
+        let old: Vec<String> = (0..50).map(|i| format!("old{}", i)).collect();
+        let mut s = State::default();
+        s.choose(d(1), &old, &[1]);
+        // The list is replaced: 2 old quotes survive, 20 new ones arrive.
+        let mut new: Vec<String> = old[..2].to_vec();
+        new.extend((0..20).map(|i| format!("new{}", i)));
+        let mut seen = HashSet::new();
+        for day in 2..=23 {
+            s.choose(d(day), &new, &[1]);
+            seen.insert(s.quote.clone().unwrap());
+        }
+        // Every new quote appears within the first cycle, with no repeats.
+        assert!((0..20).all(|i| seen.contains(&format!("new{}", i))), "{:?}", seen);
+    }
+
+    #[test]
+    fn state_without_known_lists_still_loads() {
+        let s: State = serde_json::from_str(r#"{"day":"2026-12-13","quote":"a","art":1,"quote_bag":["b"],"art_bag":[2]}"#).unwrap();
+        assert!(s.quotes_known.is_empty());
     }
 }
